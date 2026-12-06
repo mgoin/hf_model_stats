@@ -10619,6 +10619,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-02,neuralmagic/Llama-3.2-3B-Instruct-quantized.w8a8,0,169,7204,0,7
 2026-12-04,neuralmagic/Llama-3.2-3B-Instruct-quantized.w8a8,0,159,7207,0,3
 2026-12-05,neuralmagic/Llama-3.2-3B-Instruct-quantized.w8a8,0,149,7213,0,6
+2026-12-06,neuralmagic/Llama-3.2-3B-Instruct-quantized.w8a8,0,144,7214,0,1
 2024-09-27,neuralmagic/Llama-3.2-3B-quantized.w8a8,0,0,0,0,0
 2024-09-28,neuralmagic/Llama-3.2-3B-quantized.w8a8,0,6,6,0,6
 2024-09-29,neuralmagic/Llama-3.2-3B-quantized.w8a8,0,6,6,0,0
