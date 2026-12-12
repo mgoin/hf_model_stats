@@ -635,6 +635,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.Edu.seed1,1,252,1529,0,10
 2026-12-10,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.Edu.seed1,1,250,1535,0,6
 2026-12-11,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.Edu.seed1,1,253,1544,0,9
+2026-12-12,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.Edu.seed1,1,252,1549,0,5
 2025-03-03,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.Edu.seed2,0,37,37,0,37
 2025-03-09,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.Edu.seed2,0,56,56,0,19
 2025-03-10,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.Edu.seed2,0,56,56,0,0
@@ -1271,6 +1272,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.Edu.seed2,1,245,1483,0,9
 2026-12-10,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.Edu.seed2,1,245,1491,0,8
 2026-12-11,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.Edu.seed2,1,250,1502,0,11
+2026-12-12,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.Edu.seed2,1,250,1507,0,5
 2025-03-03,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.Edu.seed3,0,31,31,0,31
 2025-03-09,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.Edu.seed3,0,52,52,0,21
 2025-03-10,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.Edu.seed3,0,52,52,0,0
@@ -1907,6 +1909,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.Edu.seed3,1,241,1457,0,7
 2026-12-10,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.Edu.seed3,1,242,1466,0,9
 2026-12-11,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.Edu.seed3,1,246,1476,0,10
+2026-12-12,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.Edu.seed3,1,247,1482,0,6
 2025-03-03,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.seed1,0,132,132,0,132
 2025-03-09,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.seed1,0,218,218,0,86
 2025-03-10,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.seed1,0,218,218,0,0
@@ -2543,6 +2546,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.seed1,1,287,1832,0,10
 2026-12-10,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.seed1,1,288,1843,0,11
 2026-12-11,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.seed1,1,292,1854,0,11
+2026-12-12,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.seed1,1,293,1861,0,7
 2025-03-03,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.seed2,0,27,27,0,27
 2025-03-09,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.seed2,0,53,53,0,26
 2025-03-10,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.seed2,0,53,53,0,0
@@ -3179,6 +3183,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.seed2,1,251,1435,0,10
 2026-12-10,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.seed2,1,251,1444,0,9
 2026-12-11,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.seed2,1,253,1452,0,8
+2026-12-12,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.seed2,1,254,1458,0,6
 2025-03-03,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.seed3,0,21,21,0,21
 2025-03-09,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.seed3,0,81,81,0,60
 2025-03-10,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.seed3,0,81,81,0,0
@@ -3815,6 +3820,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.seed3,1,250,1470,0,11
 2026-12-10,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.seed3,1,252,1480,0,10
 2026-12-11,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.seed3,1,254,1488,0,8
+2026-12-12,ibm-granite/GneissWeb.7B_ablation_model_on_350B_FineWeb.seed3,1,254,1493,0,5
 2025-03-03,ibm-granite/GneissWeb.7B_ablation_model_on_350B_GneissWeb.seed1,0,62,62,0,62
 2025-03-09,ibm-granite/GneissWeb.7B_ablation_model_on_350B_GneissWeb.seed1,0,90,90,0,28
 2025-03-10,ibm-granite/GneissWeb.7B_ablation_model_on_350B_GneissWeb.seed1,0,90,90,0,0
@@ -4451,6 +4457,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/GneissWeb.7B_ablation_model_on_350B_GneissWeb.seed1,1,247,1491,0,10
 2026-12-10,ibm-granite/GneissWeb.7B_ablation_model_on_350B_GneissWeb.seed1,1,247,1497,0,6
 2026-12-11,ibm-granite/GneissWeb.7B_ablation_model_on_350B_GneissWeb.seed1,1,252,1508,0,11
+2026-12-12,ibm-granite/GneissWeb.7B_ablation_model_on_350B_GneissWeb.seed1,1,255,1516,0,8
 2025-03-03,ibm-granite/GneissWeb.7B_ablation_model_on_350B_GneissWeb.seed2,0,23,23,0,23
 2025-03-09,ibm-granite/GneissWeb.7B_ablation_model_on_350B_GneissWeb.seed2,0,80,80,0,57
 2025-03-10,ibm-granite/GneissWeb.7B_ablation_model_on_350B_GneissWeb.seed2,0,80,80,0,0
@@ -5087,6 +5094,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/GneissWeb.7B_ablation_model_on_350B_GneissWeb.seed2,1,236,1556,0,6
 2026-12-10,ibm-granite/GneissWeb.7B_ablation_model_on_350B_GneissWeb.seed2,1,238,1563,0,7
 2026-12-11,ibm-granite/GneissWeb.7B_ablation_model_on_350B_GneissWeb.seed2,1,240,1571,0,8
+2026-12-12,ibm-granite/GneissWeb.7B_ablation_model_on_350B_GneissWeb.seed2,1,240,1576,0,5
 2025-03-03,ibm-granite/GneissWeb.7B_ablation_model_on_350B_GneissWeb.seed3,0,21,21,0,21
 2025-03-09,ibm-granite/GneissWeb.7B_ablation_model_on_350B_GneissWeb.seed3,0,80,80,0,59
 2025-03-10,ibm-granite/GneissWeb.7B_ablation_model_on_350B_GneissWeb.seed3,0,80,80,0,0
@@ -5723,6 +5731,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/GneissWeb.7B_ablation_model_on_350B_GneissWeb.seed3,1,228,1443,0,7
 2026-12-10,ibm-granite/GneissWeb.7B_ablation_model_on_350B_GneissWeb.seed3,1,229,1449,0,6
 2026-12-11,ibm-granite/GneissWeb.7B_ablation_model_on_350B_GneissWeb.seed3,1,233,1459,0,10
+2026-12-12,ibm-granite/GneissWeb.7B_ablation_model_on_350B_GneissWeb.seed3,1,233,1464,0,5
 2025-03-03,ibm-granite/GneissWeb.Edu_classifier,1,0,0,1,0
 2025-03-09,ibm-granite/GneissWeb.Edu_classifier,1,0,0,0,0
 2025-03-10,ibm-granite/GneissWeb.Edu_classifier,1,0,0,0,0
@@ -6359,6 +6368,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/GneissWeb.Edu_classifier,2,0,0,0,0
 2026-12-10,ibm-granite/GneissWeb.Edu_classifier,2,0,0,0,0
 2026-12-11,ibm-granite/GneissWeb.Edu_classifier,2,0,0,0,0
+2026-12-12,ibm-granite/GneissWeb.Edu_classifier,2,0,0,0,0
 2025-03-03,ibm-granite/GneissWeb.Med_classifier,1,0,0,1,0
 2025-03-09,ibm-granite/GneissWeb.Med_classifier,1,0,0,0,0
 2025-03-10,ibm-granite/GneissWeb.Med_classifier,1,0,0,0,0
@@ -6995,6 +7005,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/GneissWeb.Med_classifier,2,0,0,0,0
 2026-12-10,ibm-granite/GneissWeb.Med_classifier,2,0,0,0,0
 2026-12-11,ibm-granite/GneissWeb.Med_classifier,2,0,0,0,0
+2026-12-12,ibm-granite/GneissWeb.Med_classifier,2,0,0,0,0
 2025-03-03,ibm-granite/GneissWeb.Quality_annotator,2,0,0,2,0
 2025-03-09,ibm-granite/GneissWeb.Quality_annotator,2,0,0,0,0
 2025-03-10,ibm-granite/GneissWeb.Quality_annotator,2,0,0,0,0
@@ -7631,6 +7642,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/GneissWeb.Quality_annotator,5,0,0,0,0
 2026-12-10,ibm-granite/GneissWeb.Quality_annotator,5,0,0,0,0
 2026-12-11,ibm-granite/GneissWeb.Quality_annotator,5,0,0,0,0
+2026-12-12,ibm-granite/GneissWeb.Quality_annotator,5,0,0,0,0
 2025-03-03,ibm-granite/GneissWeb.Sci_classifier,1,0,0,1,0
 2025-03-09,ibm-granite/GneissWeb.Sci_classifier,1,0,0,0,0
 2025-03-10,ibm-granite/GneissWeb.Sci_classifier,1,0,0,0,0
@@ -8267,6 +8279,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/GneissWeb.Sci_classifier,2,0,0,0,0
 2026-12-10,ibm-granite/GneissWeb.Sci_classifier,2,0,0,0,0
 2026-12-11,ibm-granite/GneissWeb.Sci_classifier,2,0,0,0,0
+2026-12-12,ibm-granite/GneissWeb.Sci_classifier,2,0,0,0,0
 2025-03-03,ibm-granite/GneissWeb.Tech_classifier,1,0,0,1,0
 2025-03-09,ibm-granite/GneissWeb.Tech_classifier,1,0,0,0,0
 2025-03-10,ibm-granite/GneissWeb.Tech_classifier,1,0,0,0,0
@@ -8903,6 +8916,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/GneissWeb.Tech_classifier,3,0,0,0,0
 2026-12-10,ibm-granite/GneissWeb.Tech_classifier,3,0,0,0,0
 2026-12-11,ibm-granite/GneissWeb.Tech_classifier,3,0,0,0,0
+2026-12-12,ibm-granite/GneissWeb.Tech_classifier,3,0,0,0,0
 2025-03-03,ibm-granite/GneissWeb.bloom,0,0,0,0,0
 2025-03-09,ibm-granite/GneissWeb.bloom,0,0,0,0,0
 2025-03-10,ibm-granite/GneissWeb.bloom,0,0,0,0,0
@@ -9539,6 +9553,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/GneissWeb.bloom,1,0,0,0,0
 2026-12-10,ibm-granite/GneissWeb.bloom,1,0,0,0,0
 2026-12-11,ibm-granite/GneissWeb.bloom,1,0,0,0,0
+2026-12-12,ibm-granite/GneissWeb.bloom,1,0,0,0,0
 2026-10-28,ibm-granite/LLMON-Benchmarks,0,0,0,0,0
 2026-10-02,ibm-granite/ensemble-forecasting-with-ibm-granite-time-series,1,0,0,1,0
 2026-10-03,ibm-granite/ensemble-forecasting-with-ibm-granite-time-series,2,0,0,1,0
@@ -9610,6 +9625,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/ensemble-forecasting-with-ibm-granite-time-series,15,0,0,2,0
 2026-12-10,ibm-granite/ensemble-forecasting-with-ibm-granite-time-series,16,0,0,1,0
 2026-12-11,ibm-granite/ensemble-forecasting-with-ibm-granite-time-series,17,0,0,1,0
+2026-12-12,ibm-granite/ensemble-forecasting-with-ibm-granite-time-series,18,0,0,1,0
 2025-03-03,ibm-granite/granite-20b-code-base-8k,13,501,21286,13,21286
 2025-03-09,ibm-granite/granite-20b-code-base-8k,13,191,21346,0,60
 2025-03-10,ibm-granite/granite-20b-code-base-8k,13,191,21346,0,0
@@ -10246,6 +10262,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-20b-code-base-8k,14,1342,49492,0,30
 2026-12-10,ibm-granite/granite-20b-code-base-8k,14,1333,49521,0,29
 2026-12-11,ibm-granite/granite-20b-code-base-8k,14,1340,49570,0,49
+2026-12-12,ibm-granite/granite-20b-code-base-8k,14,1306,49597,0,27
 2025-03-03,ibm-granite/granite-20b-code-base-8k-GGUF,4,183,687,4,687
 2025-03-09,ibm-granite/granite-20b-code-base-8k-GGUF,4,201,743,0,56
 2025-03-10,ibm-granite/granite-20b-code-base-8k-GGUF,4,201,743,0,0
@@ -10882,6 +10899,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-20b-code-base-8k-GGUF,5,1579,3721,0,2
 2026-12-10,ibm-granite/granite-20b-code-base-8k-GGUF,5,1571,3724,0,3
 2026-12-11,ibm-granite/granite-20b-code-base-8k-GGUF,5,1568,3725,0,1
+2026-12-12,ibm-granite/granite-20b-code-base-8k-GGUF,5,1599,3758,0,33
 2025-03-03,ibm-granite/granite-20b-code-base-r1.1,2,60,3347,2,3347
 2025-03-09,ibm-granite/granite-20b-code-base-r1.1,2,51,3349,0,2
 2025-03-10,ibm-granite/granite-20b-code-base-r1.1,2,51,3349,0,0
@@ -11518,6 +11536,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-20b-code-base-r1.1,2,261,5042,0,5
 2026-12-10,ibm-granite/granite-20b-code-base-r1.1,2,258,5049,0,7
 2026-12-11,ibm-granite/granite-20b-code-base-r1.1,2,262,5058,0,9
+2026-12-12,ibm-granite/granite-20b-code-base-r1.1,2,264,5065,0,7
 2025-03-03,ibm-granite/granite-20b-code-instruct-8k,40,2386,64986,40,64986
 2025-03-09,ibm-granite/granite-20b-code-instruct-8k,40,2174,65549,0,563
 2025-03-10,ibm-granite/granite-20b-code-instruct-8k,40,2174,65549,0,0
@@ -12154,6 +12173,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-20b-code-instruct-8k,44,1541,111395,0,49
 2026-12-10,ibm-granite/granite-20b-code-instruct-8k,44,1529,111437,0,42
 2026-12-11,ibm-granite/granite-20b-code-instruct-8k,44,1531,111498,0,61
+2026-12-12,ibm-granite/granite-20b-code-instruct-8k,44,1505,111532,0,34
 2025-03-03,ibm-granite/granite-20b-code-instruct-8k-GGUF,5,216,4599,5,4599
 2025-03-09,ibm-granite/granite-20b-code-instruct-8k-GGUF,5,262,4657,0,58
 2025-03-10,ibm-granite/granite-20b-code-instruct-8k-GGUF,5,262,4657,0,0
@@ -12790,6 +12810,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-20b-code-instruct-8k-GGUF,6,159,6962,0,1
 2026-12-10,ibm-granite/granite-20b-code-instruct-8k-GGUF,6,161,6968,0,6
 2026-12-11,ibm-granite/granite-20b-code-instruct-8k-GGUF,6,163,6974,0,6
+2026-12-12,ibm-granite/granite-20b-code-instruct-8k-GGUF,6,407,7220,0,246
 2025-03-03,ibm-granite/granite-20b-code-instruct-accelerator,3,39,330,3,330
 2025-03-09,ibm-granite/granite-20b-code-instruct-accelerator,3,33,334,0,4
 2025-03-10,ibm-granite/granite-20b-code-instruct-accelerator,3,33,334,0,0
@@ -13426,6 +13447,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-20b-code-instruct-accelerator,3,164,1329,0,3
 2026-12-10,ibm-granite/granite-20b-code-instruct-accelerator,3,160,1333,0,4
 2026-12-11,ibm-granite/granite-20b-code-instruct-accelerator,3,160,1336,0,3
+2026-12-12,ibm-granite/granite-20b-code-instruct-accelerator,3,160,1339,0,3
 2025-03-03,ibm-granite/granite-20b-code-instruct-r1.1,1,22,811,1,811
 2025-03-09,ibm-granite/granite-20b-code-instruct-r1.1,1,11,811,0,0
 2025-03-10,ibm-granite/granite-20b-code-instruct-r1.1,1,11,811,0,0
@@ -14062,6 +14084,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-20b-code-instruct-r1.1,1,715,10208,0,18
 2026-12-10,ibm-granite/granite-20b-code-instruct-r1.1,1,708,10228,0,20
 2026-12-11,ibm-granite/granite-20b-code-instruct-r1.1,1,705,10249,0,21
+2026-12-12,ibm-granite/granite-20b-code-instruct-r1.1,1,702,10267,0,18
 2025-03-03,ibm-granite/granite-20b-functioncalling,30,6001,9725,30,9725
 2025-03-09,ibm-granite/granite-20b-functioncalling,31,6076,9862,1,137
 2025-03-10,ibm-granite/granite-20b-functioncalling,31,6076,9862,0,0
@@ -14698,6 +14721,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-20b-functioncalling,36,671,21243,0,20
 2026-12-10,ibm-granite/granite-20b-functioncalling,36,669,21265,0,22
 2026-12-11,ibm-granite/granite-20b-functioncalling,36,665,21287,0,22
+2026-12-12,ibm-granite/granite-20b-functioncalling,36,673,21313,0,26
 2025-03-03,ibm-granite/granite-3.0-1b-a400m-base,6,4324,16627,6,16627
 2025-03-09,ibm-granite/granite-3.0-1b-a400m-base,6,4370,17436,0,809
 2025-03-10,ibm-granite/granite-3.0-1b-a400m-base,6,4370,17436,0,0
@@ -15334,6 +15358,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.0-1b-a400m-base,7,8120,457965,0,210
 2026-12-10,ibm-granite/granite-3.0-1b-a400m-base,7,8172,458141,0,176
 2026-12-11,ibm-granite/granite-3.0-1b-a400m-base,7,8079,458263,0,122
+2026-12-12,ibm-granite/granite-3.0-1b-a400m-base,7,7409,458407,0,144
 2025-03-03,ibm-granite/granite-3.0-1b-a400m-instruct,19,465,7652,19,7652
 2025-03-09,ibm-granite/granite-3.0-1b-a400m-instruct,19,415,7733,0,81
 2025-03-10,ibm-granite/granite-3.0-1b-a400m-instruct,19,415,7733,0,0
@@ -15970,6 +15995,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.0-1b-a400m-instruct,21,3271,192952,0,84
 2026-12-10,ibm-granite/granite-3.0-1b-a400m-instruct,21,3188,193046,0,94
 2026-12-11,ibm-granite/granite-3.0-1b-a400m-instruct,21,3129,193150,0,104
+2026-12-12,ibm-granite/granite-3.0-1b-a400m-instruct,21,3075,193258,0,108
 2025-03-03,ibm-granite/granite-3.0-2b-base,21,7398,33880,21,33880
 2025-03-09,ibm-granite/granite-3.0-2b-base,21,7506,34991,0,1111
 2025-03-10,ibm-granite/granite-3.0-2b-base,21,7506,34991,0,0
@@ -16606,6 +16632,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.0-2b-base,25,2943,98861,0,175
 2026-12-10,ibm-granite/granite-3.0-2b-base,25,2886,98899,0,38
 2026-12-11,ibm-granite/granite-3.0-2b-base,25,2824,98937,0,38
+2026-12-12,ibm-granite/granite-3.0-2b-base,25,2781,98979,0,42
 2025-03-03,ibm-granite/granite-3.0-2b-instruct,47,22638,93440,47,93440
 2025-03-09,ibm-granite/granite-3.0-2b-instruct,47,22977,97786,0,4346
 2025-03-10,ibm-granite/granite-3.0-2b-instruct,47,22977,97786,0,0
@@ -17242,6 +17269,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.0-2b-instruct,48,3128,242576,0,69
 2026-12-10,ibm-granite/granite-3.0-2b-instruct,48,3089,242636,0,60
 2026-12-11,ibm-granite/granite-3.0-2b-instruct,48,3037,242691,0,55
+2026-12-12,ibm-granite/granite-3.0-2b-instruct,48,2990,242744,0,53
 2025-03-03,ibm-granite/granite-3.0-3b-a800m-base,5,3942,14352,5,14352
 2025-03-09,ibm-granite/granite-3.0-3b-a800m-base,5,3236,14997,0,645
 2025-03-10,ibm-granite/granite-3.0-3b-a800m-base,5,3236,14997,0,0
@@ -17878,6 +17906,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.0-3b-a800m-base,5,1280,52248,0,59
 2026-12-10,ibm-granite/granite-3.0-3b-a800m-base,5,1270,52288,0,40
 2026-12-11,ibm-granite/granite-3.0-3b-a800m-base,5,1278,52336,0,48
+2026-12-12,ibm-granite/granite-3.0-3b-a800m-base,5,1267,52371,0,35
 2025-03-03,ibm-granite/granite-3.0-3b-a800m-instruct,17,4502,21995,17,21995
 2025-03-09,ibm-granite/granite-3.0-3b-a800m-instruct,17,4453,22803,0,808
 2025-03-10,ibm-granite/granite-3.0-3b-a800m-instruct,17,4453,22803,0,0
@@ -18514,6 +18543,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.0-3b-a800m-instruct,20,1441,82755,0,38
 2026-12-10,ibm-granite/granite-3.0-3b-a800m-instruct,20,1572,82929,0,174
 2026-12-11,ibm-granite/granite-3.0-3b-a800m-instruct,20,1564,82975,0,46
+2026-12-12,ibm-granite/granite-3.0-3b-a800m-instruct,20,1550,83009,0,34
 2025-03-03,ibm-granite/granite-3.0-8b-base,23,4704,33129,23,33129
 2025-03-09,ibm-granite/granite-3.0-8b-base,23,4862,34043,0,914
 2025-03-10,ibm-granite/granite-3.0-8b-base,23,4862,34043,0,0
@@ -19150,6 +19180,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.0-8b-base,27,2623,105613,0,91
 2026-12-10,ibm-granite/granite-3.0-8b-base,27,2645,105711,0,98
 2026-12-11,ibm-granite/granite-3.0-8b-base,27,2636,105796,0,85
+2026-12-12,ibm-granite/granite-3.0-8b-base,27,2639,105893,0,97
 2025-03-03,ibm-granite/granite-3.0-8b-instruct,199,29753,175169,199,175169
 2025-03-09,ibm-granite/granite-3.0-8b-instruct,199,29219,181160,0,5991
 2025-03-10,ibm-granite/granite-3.0-8b-instruct,199,29219,181160,0,0
@@ -19786,6 +19817,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.0-8b-instruct,209,12027,1067742,0,494
 2026-12-10,ibm-granite/granite-3.0-8b-instruct,209,12027,1068341,0,599
 2026-12-11,ibm-granite/granite-3.0-8b-instruct,209,12053,1068897,0,556
+2026-12-12,ibm-granite/granite-3.0-8b-instruct,209,11959,1069492,0,595
 2025-03-03,ibm-granite/granite-3.0-8b-instruct-accelerator,1,23,279,1,279
 2025-03-09,ibm-granite/granite-3.0-8b-instruct-accelerator,1,100,360,0,81
 2025-03-10,ibm-granite/granite-3.0-8b-instruct-accelerator,1,100,360,0,0
@@ -20422,6 +20454,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.0-8b-instruct-accelerator,2,156,1315,0,5
 2026-12-10,ibm-granite/granite-3.0-8b-instruct-accelerator,2,154,1317,0,2
 2026-12-11,ibm-granite/granite-3.0-8b-instruct-accelerator,2,153,1320,0,3
+2026-12-12,ibm-granite/granite-3.0-8b-instruct-accelerator,2,154,1323,0,3
 2025-03-03,ibm-granite/granite-3.0-8b-lora-intrinsics-v0.1,1,35,65,1,65
 2025-03-09,ibm-granite/granite-3.0-8b-lora-intrinsics-v0.1,2,45,84,1,19
 2025-03-10,ibm-granite/granite-3.0-8b-lora-intrinsics-v0.1,2,45,84,0,0
@@ -21058,6 +21091,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.0-8b-lora-intrinsics-v0.1,3,200,1207,0,6
 2026-12-10,ibm-granite/granite-3.0-8b-lora-intrinsics-v0.1,3,203,1214,0,7
 2026-12-11,ibm-granite/granite-3.0-8b-lora-intrinsics-v0.1,3,204,1219,0,5
+2026-12-12,ibm-granite/granite-3.0-8b-lora-intrinsics-v0.1,3,208,1227,0,8
 2025-03-03,ibm-granite/granite-3.1-1b-a400m-base,6,4248,8932,6,8932
 2025-03-09,ibm-granite/granite-3.1-1b-a400m-base,6,4533,9964,0,1032
 2025-03-10,ibm-granite/granite-3.1-1b-a400m-base,6,4533,9964,0,0
@@ -21694,6 +21728,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.1-1b-a400m-base,15,12239,84709,0,72
 2026-12-10,ibm-granite/granite-3.1-1b-a400m-base,15,12227,84824,0,115
 2026-12-11,ibm-granite/granite-3.1-1b-a400m-base,15,12203,84937,0,113
+2026-12-12,ibm-granite/granite-3.1-1b-a400m-base,15,12224,85059,0,122
 2025-03-03,ibm-granite/granite-3.1-1b-a400m-instruct,13,6066,14534,13,14534
 2025-03-09,ibm-granite/granite-3.1-1b-a400m-instruct,13,5511,15368,0,834
 2025-03-10,ibm-granite/granite-3.1-1b-a400m-instruct,13,5511,15368,0,0
@@ -22330,6 +22365,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.1-1b-a400m-instruct,27,13020,134263,0,755
 2026-12-10,ibm-granite/granite-3.1-1b-a400m-instruct,27,13801,135486,0,1223
 2026-12-11,ibm-granite/granite-3.1-1b-a400m-instruct,27,17648,139566,0,4080
+2026-12-12,ibm-granite/granite-3.1-1b-a400m-instruct,27,22468,144755,0,5189
 2025-03-03,ibm-granite/granite-3.1-2b-base,12,10566,19011,12,19011
 2025-03-09,ibm-granite/granite-3.1-2b-base,12,12012,21519,0,2508
 2025-03-10,ibm-granite/granite-3.1-2b-base,12,12012,21519,0,0
@@ -22966,6 +23002,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.1-2b-base,15,2642,113831,0,54
 2026-12-10,ibm-granite/granite-3.1-2b-base,15,2748,113984,0,153
 2026-12-11,ibm-granite/granite-3.1-2b-base,15,2859,114149,0,165
+2026-12-12,ibm-granite/granite-3.1-2b-base,15,2904,114239,0,90
 2025-03-03,ibm-granite/granite-3.1-2b-instruct,41,42192,64776,41,64776
 2025-03-09,ibm-granite/granite-3.1-2b-instruct,43,42303,71288,2,6512
 2025-03-10,ibm-granite/granite-3.1-2b-instruct,43,42303,71288,0,0
@@ -23602,6 +23639,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.1-2b-instruct,57,8169,387359,0,166
 2026-12-10,ibm-granite/granite-3.1-2b-instruct,57,8027,387535,0,176
 2026-12-11,ibm-granite/granite-3.1-2b-instruct,57,7994,387747,0,212
+2026-12-12,ibm-granite/granite-3.1-2b-instruct,57,7925,387951,0,204
 2025-03-03,ibm-granite/granite-3.1-3b-a800m-base,5,3821,10419,5,10419
 2025-03-09,ibm-granite/granite-3.1-3b-a800m-base,5,3598,11009,0,590
 2025-03-10,ibm-granite/granite-3.1-3b-a800m-base,5,3598,11009,0,0
@@ -24238,6 +24276,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.1-3b-a800m-base,11,4737,73378,0,83
 2026-12-10,ibm-granite/granite-3.1-3b-a800m-base,11,4699,73444,0,66
 2026-12-11,ibm-granite/granite-3.1-3b-a800m-base,11,4656,73517,0,73
+2026-12-12,ibm-granite/granite-3.1-3b-a800m-base,11,4561,73593,0,76
 2025-03-03,ibm-granite/granite-3.1-3b-a800m-instruct,21,5743,28909,21,28909
 2025-03-09,ibm-granite/granite-3.1-3b-a800m-instruct,21,5370,29609,0,700
 2025-03-10,ibm-granite/granite-3.1-3b-a800m-instruct,21,5370,29609,0,0
@@ -24874,6 +24913,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.1-3b-a800m-instruct,33,25909,460560,0,628
 2026-12-10,ibm-granite/granite-3.1-3b-a800m-instruct,33,26176,461190,0,630
 2026-12-11,ibm-granite/granite-3.1-3b-a800m-instruct,33,26479,461963,0,773
+2026-12-12,ibm-granite/granite-3.1-3b-a800m-instruct,33,25916,462956,0,993
 2025-03-03,ibm-granite/granite-3.1-8b-base,20,8071,19767,20,19767
 2025-03-09,ibm-granite/granite-3.1-8b-base,20,8015,21756,0,1989
 2025-03-10,ibm-granite/granite-3.1-8b-base,20,8015,21756,0,0
@@ -25510,6 +25550,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.1-8b-base,25,3184,131323,0,94
 2026-12-10,ibm-granite/granite-3.1-8b-base,25,3239,131430,0,107
 2026-12-11,ibm-granite/granite-3.1-8b-base,25,3141,131523,0,93
+2026-12-12,ibm-granite/granite-3.1-8b-base,25,3180,131609,0,86
 2025-03-03,ibm-granite/granite-3.1-8b-instruct,152,96545,187479,152,187479
 2025-03-09,ibm-granite/granite-3.1-8b-instruct,153,91369,203122,1,15643
 2025-03-10,ibm-granite/granite-3.1-8b-instruct,153,91369,203122,0,0
@@ -26146,6 +26187,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.1-8b-instruct,169,43481,1828618,0,889
 2026-12-10,ibm-granite/granite-3.1-8b-instruct,169,43160,1829729,0,1111
 2026-12-11,ibm-granite/granite-3.1-8b-instruct,169,42668,1830859,0,1130
+2026-12-12,ibm-granite/granite-3.1-8b-instruct,169,41784,1831717,0,858
 2025-03-03,ibm-granite/granite-3.1-8b-lora-intrinsics-v0.1,0,39,39,0,39
 2025-03-09,ibm-granite/granite-3.1-8b-lora-intrinsics-v0.1,0,42,42,0,3
 2025-03-10,ibm-granite/granite-3.1-8b-lora-intrinsics-v0.1,0,42,42,0,0
@@ -26782,6 +26824,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.1-8b-lora-intrinsics-v0.1,0,193,1102,0,4
 2026-12-10,ibm-granite/granite-3.1-8b-lora-intrinsics-v0.1,0,195,1108,0,6
 2026-12-11,ibm-granite/granite-3.1-8b-lora-intrinsics-v0.1,0,199,1116,0,8
+2026-12-12,ibm-granite/granite-3.1-8b-lora-intrinsics-v0.1,0,204,1124,0,8
 2025-03-03,ibm-granite/granite-3.2-2b-instruct,20,3331,3331,20,3331
 2025-03-09,ibm-granite/granite-3.2-2b-instruct,31,8199,8199,11,4868
 2025-03-10,ibm-granite/granite-3.2-2b-instruct,30,8199,8199,-1,0
@@ -27418,6 +27461,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.2-2b-instruct,54,4244,234474,0,217
 2026-12-10,ibm-granite/granite-3.2-2b-instruct,54,4208,234615,0,141
 2026-12-11,ibm-granite/granite-3.2-2b-instruct,54,4180,234774,0,159
+2026-12-12,ibm-granite/granite-3.2-2b-instruct,54,4148,234916,0,142
 2025-04-17,ibm-granite/granite-3.2-8b-alora-jailbreak,0,0,0,0,0
 2025-04-18,ibm-granite/granite-3.2-8b-alora-jailbreak,0,0,0,0,0
 2025-04-19,ibm-granite/granite-3.2-8b-alora-jailbreak,0,0,0,0,0
@@ -28018,6 +28062,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.2-8b-alora-jailbreak,0,0,0,0,0
 2026-12-10,ibm-granite/granite-3.2-8b-alora-jailbreak,0,0,0,0,0
 2026-12-11,ibm-granite/granite-3.2-8b-alora-jailbreak,0,0,0,0,0
+2026-12-12,ibm-granite/granite-3.2-8b-alora-jailbreak,0,0,0,0,0
 2025-04-17,ibm-granite/granite-3.2-8b-alora-rag-answerability-prediction,0,0,0,0,0
 2025-04-18,ibm-granite/granite-3.2-8b-alora-rag-answerability-prediction,0,0,0,0,0
 2025-04-19,ibm-granite/granite-3.2-8b-alora-rag-answerability-prediction,0,0,0,0,0
@@ -28953,6 +28998,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.2-8b-alora-rag-query-rewrite,4,0,0,0,0
 2026-12-10,ibm-granite/granite-3.2-8b-alora-rag-query-rewrite,4,0,0,0,0
 2026-12-11,ibm-granite/granite-3.2-8b-alora-rag-query-rewrite,4,0,0,0,0
+2026-12-12,ibm-granite/granite-3.2-8b-alora-rag-query-rewrite,4,0,0,0,0
 2025-06-04,ibm-granite/granite-3.2-8b-alora-requirement-check,0,0,0,0,0
 2025-06-05,ibm-granite/granite-3.2-8b-alora-requirement-check,0,0,0,0,0
 2025-06-06,ibm-granite/granite-3.2-8b-alora-requirement-check,0,0,0,0,0
@@ -29505,6 +29551,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.2-8b-alora-requirement-check,1,0,0,0,0
 2026-12-10,ibm-granite/granite-3.2-8b-alora-requirement-check,1,0,0,0,0
 2026-12-11,ibm-granite/granite-3.2-8b-alora-requirement-check,1,0,0,0,0
+2026-12-12,ibm-granite/granite-3.2-8b-alora-requirement-check,1,0,0,0,0
 2025-04-17,ibm-granite/granite-3.2-8b-alora-uncertainty,0,0,0,0,0
 2025-04-18,ibm-granite/granite-3.2-8b-alora-uncertainty,0,0,0,0,0
 2025-04-19,ibm-granite/granite-3.2-8b-alora-uncertainty,0,0,0,0,0
@@ -30476,6 +30523,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.2-8b-instruct,92,36199,442992,0,1145
 2026-12-10,ibm-granite/granite-3.2-8b-instruct,92,35491,444046,0,1054
 2026-12-11,ibm-granite/granite-3.2-8b-instruct,92,34576,444989,0,943
+2026-12-12,ibm-granite/granite-3.2-8b-instruct,92,33718,445993,0,1004
 2025-03-03,ibm-granite/granite-3.2-8b-instruct-preview,63,8001,8001,63,8001
 2025-03-09,ibm-granite/granite-3.2-8b-instruct-preview,68,9482,9482,5,1481
 2025-03-10,ibm-granite/granite-3.2-8b-instruct-preview,68,9482,9482,0,0
@@ -31112,6 +31160,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.2-8b-instruct-preview,69,2818,21984,0,104
 2026-12-10,ibm-granite/granite-3.2-8b-instruct-preview,69,2864,22081,0,97
 2026-12-11,ibm-granite/granite-3.2-8b-instruct-preview,69,2777,22122,0,41
+2026-12-12,ibm-granite/granite-3.2-8b-instruct-preview,69,2727,22179,0,57
 2025-04-17,ibm-granite/granite-3.2-8b-lora-jailbreak,0,0,0,0,0
 2025-04-18,ibm-granite/granite-3.2-8b-lora-jailbreak,0,0,0,0,0
 2025-04-19,ibm-granite/granite-3.2-8b-lora-jailbreak,0,0,0,0,0
@@ -31712,6 +31761,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.2-8b-lora-jailbreak,1,0,0,0,0
 2026-12-10,ibm-granite/granite-3.2-8b-lora-jailbreak,1,0,0,0,0
 2026-12-11,ibm-granite/granite-3.2-8b-lora-jailbreak,1,0,0,0,0
+2026-12-12,ibm-granite/granite-3.2-8b-lora-jailbreak,1,0,0,0,0
 2025-04-12,ibm-granite/granite-3.2-8b-lora-rag-answerability-prediction,0,0,0,0,0
 2025-04-13,ibm-granite/granite-3.2-8b-lora-rag-answerability-prediction,0,10,10,0,10
 2025-04-14,ibm-granite/granite-3.2-8b-lora-rag-answerability-prediction,0,16,16,0,6
@@ -32657,6 +32707,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.2-8b-lora-rag-citation-generation,5,62,942,0,5
 2026-12-10,ibm-granite/granite-3.2-8b-lora-rag-citation-generation,5,65,945,0,3
 2026-12-11,ibm-granite/granite-3.2-8b-lora-rag-citation-generation,5,65,945,0,0
+2026-12-12,ibm-granite/granite-3.2-8b-lora-rag-citation-generation,5,66,948,0,3
 2025-04-12,ibm-granite/granite-3.2-8b-lora-rag-hallucination-detection,1,0,0,1,0
 2025-04-13,ibm-granite/granite-3.2-8b-lora-rag-hallucination-detection,1,10,10,0,10
 2025-04-14,ibm-granite/granite-3.2-8b-lora-rag-hallucination-detection,1,12,12,0,2
@@ -33942,6 +33993,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.2-8b-lora-uncertainty,2,0,0,0,0
 2026-12-10,ibm-granite/granite-3.2-8b-lora-uncertainty,2,0,0,0,0
 2026-12-11,ibm-granite/granite-3.2-8b-lora-uncertainty,2,0,0,0,0
+2026-12-12,ibm-granite/granite-3.2-8b-lora-uncertainty,2,0,0,0,0
 2025-04-17,ibm-granite/granite-3.3-2b-base,3,83,83,3,83
 2025-04-18,ibm-granite/granite-3.3-2b-base,4,109,109,1,26
 2025-04-19,ibm-granite/granite-3.3-2b-base,4,213,213,0,104
@@ -34542,6 +34594,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.3-2b-base,23,3093,119160,0,195
 2026-12-10,ibm-granite/granite-3.3-2b-base,23,3126,119266,0,106
 2026-12-11,ibm-granite/granite-3.3-2b-base,23,2944,119331,0,65
+2026-12-12,ibm-granite/granite-3.3-2b-base,23,2882,119430,0,99
 2025-05-03,ibm-granite/granite-3.3-2b-base-GGUF,0,0,0,0,0
 2025-05-04,ibm-granite/granite-3.3-2b-base-GGUF,0,0,0,0,0
 2025-05-05,ibm-granite/granite-3.3-2b-base-GGUF,0,1,1,0,1
@@ -35126,6 +35179,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.3-2b-base-GGUF,2,2068,8092,0,35
 2026-12-10,ibm-granite/granite-3.3-2b-base-GGUF,2,2086,8116,0,24
 2026-12-11,ibm-granite/granite-3.3-2b-base-GGUF,2,2165,8197,0,81
+2026-12-12,ibm-granite/granite-3.3-2b-base-GGUF,2,2265,8304,0,107
 2025-04-17,ibm-granite/granite-3.3-2b-instruct,8,111,111,8,111
 2025-04-18,ibm-granite/granite-3.3-2b-instruct,13,433,433,5,322
 2025-04-19,ibm-granite/granite-3.3-2b-instruct,16,21099,21099,3,20666
@@ -35726,6 +35780,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.3-2b-instruct,88,28837,2005421,0,851
 2026-12-10,ibm-granite/granite-3.3-2b-instruct,88,28669,2006208,0,787
 2026-12-11,ibm-granite/granite-3.3-2b-instruct,88,27930,2007413,0,1205
+2026-12-12,ibm-granite/granite-3.3-2b-instruct,88,27869,2008370,0,957
 2025-04-17,ibm-granite/granite-3.3-2b-instruct-GGUF,1,57,57,1,57
 2025-04-18,ibm-granite/granite-3.3-2b-instruct-GGUF,1,374,374,0,317
 2025-04-19,ibm-granite/granite-3.3-2b-instruct-GGUF,1,909,909,0,535
@@ -36326,6 +36381,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.3-2b-instruct-GGUF,16,17601,55108,0,330
 2026-12-10,ibm-granite/granite-3.3-2b-instruct-GGUF,16,17991,55683,0,575
 2026-12-11,ibm-granite/granite-3.3-2b-instruct-GGUF,16,18074,55918,0,235
+2026-12-12,ibm-granite/granite-3.3-2b-instruct-GGUF,16,18251,56215,0,297
 2025-06-22,ibm-granite/granite-3.3-8b-alora-requirement-check,0,0,0,0,0
 2025-06-23,ibm-granite/granite-3.3-8b-alora-requirement-check,0,0,0,0,0
 2025-06-24,ibm-granite/granite-3.3-8b-alora-requirement-check,0,0,0,0,0
@@ -36860,6 +36916,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.3-8b-alora-requirement-check,2,0,0,0,0
 2026-12-10,ibm-granite/granite-3.3-8b-alora-requirement-check,2,0,0,0,0
 2026-12-11,ibm-granite/granite-3.3-8b-alora-requirement-check,2,0,0,0,0
+2026-12-12,ibm-granite/granite-3.3-8b-alora-requirement-check,2,0,0,0,0
 2025-08-09,ibm-granite/granite-3.3-8b-alora-uncertainty,0,0,0,0,0
 2025-08-10,ibm-granite/granite-3.3-8b-alora-uncertainty,0,0,0,0,0
 2025-08-11,ibm-granite/granite-3.3-8b-alora-uncertainty,0,0,0,0,0
@@ -37346,6 +37403,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.3-8b-alora-uncertainty,1,0,0,0,0
 2026-12-10,ibm-granite/granite-3.3-8b-alora-uncertainty,1,0,0,0,0
 2026-12-11,ibm-granite/granite-3.3-8b-alora-uncertainty,1,0,0,0,0
+2026-12-12,ibm-granite/granite-3.3-8b-alora-uncertainty,1,0,0,0,0
 2025-04-17,ibm-granite/granite-3.3-8b-base,5,62,62,5,62
 2025-04-18,ibm-granite/granite-3.3-8b-base,7,136,136,2,74
 2025-04-19,ibm-granite/granite-3.3-8b-base,7,182,182,0,46
@@ -37946,6 +38004,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.3-8b-base,27,3456,1624285,0,207
 2026-12-10,ibm-granite/granite-3.3-8b-base,27,3446,1624350,0,65
 2026-12-11,ibm-granite/granite-3.3-8b-base,27,3179,1624409,0,59
+2026-12-12,ibm-granite/granite-3.3-8b-base,27,3110,1624464,0,55
 2025-05-03,ibm-granite/granite-3.3-8b-base-GGUF,0,0,0,0,0
 2025-05-04,ibm-granite/granite-3.3-8b-base-GGUF,0,0,0,0,0
 2025-05-05,ibm-granite/granite-3.3-8b-base-GGUF,0,0,0,0,0
@@ -38530,6 +38589,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.3-8b-base-GGUF,1,2238,8735,0,22
 2026-12-10,ibm-granite/granite-3.3-8b-base-GGUF,1,2255,8761,0,26
 2026-12-11,ibm-granite/granite-3.3-8b-base-GGUF,1,2263,8777,0,16
+2026-12-12,ibm-granite/granite-3.3-8b-base-GGUF,1,2317,8837,0,60
 2025-04-17,ibm-granite/granite-3.3-8b-instruct,16,356,356,16,356
 2025-04-18,ibm-granite/granite-3.3-8b-instruct,32,895,895,16,539
 2025-04-19,ibm-granite/granite-3.3-8b-instruct,42,2433,2433,10,1538
@@ -39130,6 +39190,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.3-8b-instruct,163,53742,2128947,0,1372
 2026-12-10,ibm-granite/granite-3.3-8b-instruct,163,47986,2130342,0,1395
 2026-12-11,ibm-granite/granite-3.3-8b-instruct,163,43936,2131656,0,1314
+2026-12-12,ibm-granite/granite-3.3-8b-instruct,163,42751,2133580,0,1924
 2025-10-18,ibm-granite/granite-3.3-8b-instruct-FP8,1,0,0,1,0
 2025-10-19,ibm-granite/granite-3.3-8b-instruct-FP8,1,10,10,0,10
 2025-10-20,ibm-granite/granite-3.3-8b-instruct-FP8,1,14,14,0,4
@@ -39547,6 +39608,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.3-8b-instruct-FP8,3,2022,66393,0,26
 2026-12-10,ibm-granite/granite-3.3-8b-instruct-FP8,3,1886,66428,0,35
 2026-12-11,ibm-granite/granite-3.3-8b-instruct-FP8,3,1728,66464,0,36
+2026-12-12,ibm-granite/granite-3.3-8b-instruct-FP8,3,1744,66525,0,61
 2025-04-17,ibm-granite/granite-3.3-8b-instruct-GGUF,3,57,57,3,57
 2025-04-18,ibm-granite/granite-3.3-8b-instruct-GGUF,9,820,820,6,763
 2025-04-19,ibm-granite/granite-3.3-8b-instruct-GGUF,10,1984,1984,1,1164
@@ -40147,6 +40209,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.3-8b-instruct-GGUF,41,15241,192858,0,849
 2026-12-10,ibm-granite/granite-3.3-8b-instruct-GGUF,41,15771,193621,0,763
 2026-12-11,ibm-granite/granite-3.3-8b-instruct-GGUF,41,15968,193864,0,243
+2026-12-12,ibm-granite/granite-3.3-8b-instruct-GGUF,41,16330,194672,0,808
 2025-06-17,ibm-granite/granite-3.3-8b-lora-math-prm,0,0,0,0,0
 2025-06-18,ibm-granite/granite-3.3-8b-lora-math-prm,1,0,0,1,0
 2025-06-19,ibm-granite/granite-3.3-8b-lora-math-prm,1,0,0,0,0
@@ -40686,6 +40749,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.3-8b-lora-math-prm,10,0,0,0,0
 2026-12-10,ibm-granite/granite-3.3-8b-lora-math-prm,10,0,0,0,0
 2026-12-11,ibm-granite/granite-3.3-8b-lora-math-prm,10,0,0,0,0
+2026-12-12,ibm-granite/granite-3.3-8b-lora-math-prm,10,0,0,0,0
 2025-06-16,ibm-granite/granite-3.3-8b-lora-uncertainty,0,0,0,0,0
 2025-06-17,ibm-granite/granite-3.3-8b-lora-uncertainty,0,0,0,0,0
 2025-06-18,ibm-granite/granite-3.3-8b-lora-uncertainty,0,0,0,0,0
@@ -41337,6 +41401,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.3-8b-math-prm-v2,15,3123,7006,0,114
 2026-12-10,ibm-granite/granite-3.3-8b-math-prm-v2,15,3167,7107,0,101
 2026-12-11,ibm-granite/granite-3.3-8b-math-prm-v2,15,3068,7147,0,40
+2026-12-12,ibm-granite/granite-3.3-8b-math-prm-v2,15,3017,7203,0,56
 2025-06-14,ibm-granite/granite-3.3-8b-rag-agent-lib,1,0,0,1,0
 2025-06-15,ibm-granite/granite-3.3-8b-rag-agent-lib,2,0,0,1,0
 2025-06-16,ibm-granite/granite-3.3-8b-rag-agent-lib,3,0,0,1,0
@@ -41879,6 +41944,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.3-8b-rag-agent-lib,13,0,0,0,0
 2026-12-10,ibm-granite/granite-3.3-8b-rag-agent-lib,13,0,0,0,0
 2026-12-11,ibm-granite/granite-3.3-8b-rag-agent-lib,13,0,0,0,0
+2026-12-12,ibm-granite/granite-3.3-8b-rag-agent-lib,13,0,0,0,0
 2025-10-25,ibm-granite/granite-3.3-8b-security-lib,2,0,0,2,0
 2025-10-26,ibm-granite/granite-3.3-8b-security-lib,2,0,0,0,0
 2025-10-27,ibm-granite/granite-3.3-8b-security-lib,2,0,0,0,0
@@ -42289,6 +42355,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3.3-8b-security-lib,6,0,0,0,0
 2026-12-10,ibm-granite/granite-3.3-8b-security-lib,6,0,0,0,0
 2026-12-11,ibm-granite/granite-3.3-8b-security-lib,6,0,0,0,0
+2026-12-12,ibm-granite/granite-3.3-8b-security-lib,6,0,0,0,0
 2025-03-03,ibm-granite/granite-34b-code-base-8k,19,400,12324,19,12324
 2025-03-09,ibm-granite/granite-34b-code-base-8k,19,181,12387,0,63
 2025-03-10,ibm-granite/granite-34b-code-base-8k,19,181,12387,0,0
@@ -42925,6 +42992,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-34b-code-base-8k,21,897,17586,0,25
 2026-12-10,ibm-granite/granite-34b-code-base-8k,21,893,17614,0,28
 2026-12-11,ibm-granite/granite-34b-code-base-8k,21,884,17636,0,22
+2026-12-12,ibm-granite/granite-34b-code-base-8k,21,874,17660,0,24
 2025-03-03,ibm-granite/granite-34b-code-base-8k-GGUF,3,138,600,3,600
 2025-03-09,ibm-granite/granite-34b-code-base-8k-GGUF,3,187,652,0,52
 2025-03-10,ibm-granite/granite-34b-code-base-8k-GGUF,3,187,652,0,0
@@ -43561,6 +43629,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-34b-code-base-8k-GGUF,3,102,2058,0,1
 2026-12-10,ibm-granite/granite-34b-code-base-8k-GGUF,3,101,2060,0,2
 2026-12-11,ibm-granite/granite-34b-code-base-8k-GGUF,3,97,2062,0,2
+2026-12-12,ibm-granite/granite-34b-code-base-8k-GGUF,3,125,2090,0,28
 2025-03-03,ibm-granite/granite-34b-code-instruct-8k,74,2171,17614,74,17614
 2025-03-09,ibm-granite/granite-34b-code-instruct-8k,74,1877,17779,0,165
 2025-03-10,ibm-granite/granite-34b-code-instruct-8k,74,1877,17779,0,0
@@ -44197,6 +44266,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-34b-code-instruct-8k,79,1061,136815,0,50
 2026-12-10,ibm-granite/granite-34b-code-instruct-8k,79,1051,136842,0,27
 2026-12-11,ibm-granite/granite-34b-code-instruct-8k,79,1045,136871,0,29
+2026-12-12,ibm-granite/granite-34b-code-instruct-8k,79,1038,136899,0,28
 2025-03-03,ibm-granite/granite-34b-code-instruct-8k-GGUF,3,206,1536,3,1536
 2025-03-09,ibm-granite/granite-34b-code-instruct-8k-GGUF,3,242,1587,0,51
 2025-03-10,ibm-granite/granite-34b-code-instruct-8k-GGUF,3,242,1587,0,0
@@ -44833,6 +44903,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-34b-code-instruct-8k-GGUF,8,142,4119,0,4
 2026-12-10,ibm-granite/granite-34b-code-instruct-8k-GGUF,8,143,4122,0,3
 2026-12-11,ibm-granite/granite-34b-code-instruct-8k-GGUF,8,147,4128,0,6
+2026-12-12,ibm-granite/granite-34b-code-instruct-8k-GGUF,8,527,4511,0,383
 2025-03-03,ibm-granite/granite-34b-code-instruct-accelerator,0,56,101,0,101
 2025-03-09,ibm-granite/granite-34b-code-instruct-accelerator,0,55,104,0,3
 2025-03-10,ibm-granite/granite-34b-code-instruct-accelerator,0,55,104,0,0
@@ -45469,6 +45540,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-34b-code-instruct-accelerator,0,151,944,0,4
 2026-12-10,ibm-granite/granite-34b-code-instruct-accelerator,0,146,947,0,3
 2026-12-11,ibm-granite/granite-34b-code-instruct-accelerator,0,145,950,0,3
+2026-12-12,ibm-granite/granite-34b-code-instruct-accelerator,0,145,953,0,3
 2025-03-03,ibm-granite/granite-3b-code-base-128k,6,621,5366,6,5366
 2025-03-09,ibm-granite/granite-3b-code-base-128k,6,672,5437,0,71
 2025-03-10,ibm-granite/granite-3b-code-base-128k,6,672,5437,0,0
@@ -46105,6 +46177,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3b-code-base-128k,7,933,11648,0,24
 2026-12-10,ibm-granite/granite-3b-code-base-128k,7,928,11675,0,27
 2026-12-11,ibm-granite/granite-3b-code-base-128k,7,921,11695,0,20
+2026-12-12,ibm-granite/granite-3b-code-base-128k,7,920,11715,0,20
 2025-03-03,ibm-granite/granite-3b-code-base-2k,37,6635,162292,37,162292
 2025-03-09,ibm-granite/granite-3b-code-base-2k,38,5803,162999,1,707
 2025-03-10,ibm-granite/granite-3b-code-base-2k,38,5803,162999,0,0
@@ -46741,6 +46814,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3b-code-base-2k,38,41062,756526,0,1346
 2026-12-10,ibm-granite/granite-3b-code-base-2k,38,41089,757930,0,1404
 2026-12-11,ibm-granite/granite-3b-code-base-2k,38,41121,759311,0,1381
+2026-12-12,ibm-granite/granite-3b-code-base-2k,38,41117,760735,0,1424
 2025-03-03,ibm-granite/granite-3b-code-base-2k-GGUF,2,65,779,2,779
 2025-03-09,ibm-granite/granite-3b-code-base-2k-GGUF,2,56,783,0,4
 2025-03-10,ibm-granite/granite-3b-code-base-2k-GGUF,2,56,783,0,0
@@ -47377,6 +47451,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3b-code-base-2k-GGUF,3,149,2432,0,5
 2026-12-10,ibm-granite/granite-3b-code-base-2k-GGUF,3,147,2435,0,3
 2026-12-11,ibm-granite/granite-3b-code-base-2k-GGUF,3,144,2437,0,2
+2026-12-12,ibm-granite/granite-3b-code-base-2k-GGUF,3,172,2466,0,29
 2025-03-03,ibm-granite/granite-3b-code-instruct-128k,8,4441,9784,8,9784
 2025-03-09,ibm-granite/granite-3b-code-instruct-128k,8,3834,9855,0,71
 2025-03-10,ibm-granite/granite-3b-code-instruct-128k,8,3834,9855,0,0
@@ -48013,6 +48088,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3b-code-instruct-128k,13,1231,84330,0,37
 2026-12-10,ibm-granite/granite-3b-code-instruct-128k,13,1219,84362,0,32
 2026-12-11,ibm-granite/granite-3b-code-instruct-128k,13,1211,84393,0,31
+2026-12-12,ibm-granite/granite-3b-code-instruct-128k,13,1216,84428,0,35
 2025-03-03,ibm-granite/granite-3b-code-instruct-2k,35,3534,118134,35,118134
 2025-03-09,ibm-granite/granite-3b-code-instruct-2k,35,2695,118442,0,308
 2025-03-10,ibm-granite/granite-3b-code-instruct-2k,35,2695,118442,0,0
@@ -48649,6 +48725,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3b-code-instruct-2k,40,1544,189121,0,52
 2026-12-10,ibm-granite/granite-3b-code-instruct-2k,40,1544,189163,0,42
 2026-12-11,ibm-granite/granite-3b-code-instruct-2k,40,1524,189192,0,29
+2026-12-12,ibm-granite/granite-3b-code-instruct-2k,40,1908,189615,0,423
 2025-03-03,ibm-granite/granite-3b-code-instruct-2k-GGUF,5,56,3650,5,3650
 2025-03-09,ibm-granite/granite-3b-code-instruct-2k-GGUF,5,56,3660,0,10
 2025-03-10,ibm-granite/granite-3b-code-instruct-2k-GGUF,5,56,3660,0,0
@@ -49285,6 +49362,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3b-code-instruct-2k-GGUF,8,464,7275,0,4
 2026-12-10,ibm-granite/granite-3b-code-instruct-2k-GGUF,8,471,7283,0,8
 2026-12-11,ibm-granite/granite-3b-code-instruct-2k-GGUF,8,705,7521,0,238
+2026-12-12,ibm-granite/granite-3b-code-instruct-2k-GGUF,8,829,7652,0,131
 2025-03-03,ibm-granite/granite-3b-code-instruct-accelerator,0,60,46604,0,46604
 2025-03-09,ibm-granite/granite-3b-code-instruct-accelerator,0,40,46633,0,29
 2025-03-10,ibm-granite/granite-3b-code-instruct-accelerator,0,40,46633,0,0
@@ -49921,6 +49999,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-3b-code-instruct-accelerator,1,143,48175,0,4
 2026-12-10,ibm-granite/granite-3b-code-instruct-accelerator,1,137,48178,0,3
 2026-12-11,ibm-granite/granite-3b-code-instruct-accelerator,1,137,48181,0,3
+2026-12-12,ibm-granite/granite-3b-code-instruct-accelerator,1,136,48184,0,3
 2025-10-29,ibm-granite/granite-4.0-1b,24,63,63,24,63
 2025-10-30,ibm-granite/granite-4.0-1b,31,194,194,7,131
 2025-10-31,ibm-granite/granite-4.0-1b,35,445,445,4,251
@@ -50327,6 +50406,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-1b,58,16044,164362,0,1018
 2026-12-10,ibm-granite/granite-4.0-1b,58,15999,164857,0,495
 2026-12-11,ibm-granite/granite-4.0-1b,58,15849,165103,0,246
+2026-12-12,ibm-granite/granite-4.0-1b,58,15787,165524,0,421
 2025-11-11,ibm-granite/granite-4.0-1b-GGUF,0,157,157,0,157
 2025-11-12,ibm-granite/granite-4.0-1b-GGUF,0,231,231,0,74
 2025-11-13,ibm-granite/granite-4.0-1b-GGUF,0,343,343,0,112
@@ -50720,6 +50800,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-1b-GGUF,6,8738,37399,0,241
 2026-12-10,ibm-granite/granite-4.0-1b-GGUF,6,9062,38017,0,618
 2026-12-11,ibm-granite/granite-4.0-1b-GGUF,6,9097,38213,0,196
+2026-12-12,ibm-granite/granite-4.0-1b-GGUF,6,9310,38670,0,457
 2025-10-29,ibm-granite/granite-4.0-1b-base,21,31,31,21,31
 2025-10-30,ibm-granite/granite-4.0-1b-base,25,125,125,4,94
 2025-10-31,ibm-granite/granite-4.0-1b-base,26,217,217,1,92
@@ -51126,6 +51207,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-1b-base,35,7357,132312,0,180
 2026-12-10,ibm-granite/granite-4.0-1b-base,35,7159,132453,0,141
 2026-12-11,ibm-granite/granite-4.0-1b-base,35,7070,132607,0,154
+2026-12-12,ibm-granite/granite-4.0-1b-base,35,6963,132741,0,134
 2025-11-11,ibm-granite/granite-4.0-1b-base-GGUF,0,138,138,0,138
 2025-11-12,ibm-granite/granite-4.0-1b-base-GGUF,0,170,170,0,32
 2025-11-13,ibm-granite/granite-4.0-1b-base-GGUF,0,225,225,0,55
@@ -51519,6 +51601,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-1b-base-GGUF,3,3554,9539,0,67
 2026-12-10,ibm-granite/granite-4.0-1b-base-GGUF,3,3615,9613,0,74
 2026-12-11,ibm-granite/granite-4.0-1b-base-GGUF,3,3692,9711,0,98
+2026-12-12,ibm-granite/granite-4.0-1b-base-GGUF,3,3875,9912,0,201
 2026-03-07,ibm-granite/granite-4.0-1b-speech,9,59,59,9,59
 2026-03-08,ibm-granite/granite-4.0-1b-speech,25,165,165,16,106
 2026-03-09,ibm-granite/granite-4.0-1b-speech,35,617,617,10,452
@@ -51797,6 +51880,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-1b-speech,251,92955,1019323,0,739
 2026-12-10,ibm-granite/granite-4.0-1b-speech,252,85631,1020045,1,722
 2026-12-11,ibm-granite/granite-4.0-1b-speech,252,78214,1020573,0,528
+2026-12-12,ibm-granite/granite-4.0-1b-speech,252,70805,1021280,0,707
 2026-05-13,ibm-granite/granite-4.0-1b-speech-GGUF,0,0,0,0,0
 2026-05-14,ibm-granite/granite-4.0-1b-speech-GGUF,0,74,74,0,74
 2026-05-15,ibm-granite/granite-4.0-1b-speech-GGUF,0,165,165,0,91
@@ -52008,6 +52092,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-1b-speech-GGUF,2,1291,2515,0,14
 2026-12-10,ibm-granite/granite-4.0-1b-speech-GGUF,2,1310,2535,0,20
 2026-12-11,ibm-granite/granite-4.0-1b-speech-GGUF,2,1313,2539,0,4
+2026-12-12,ibm-granite/granite-4.0-1b-speech-GGUF,2,1349,2577,0,38
 2025-10-29,ibm-granite/granite-4.0-350m,25,98,98,25,98
 2025-10-30,ibm-granite/granite-4.0-350m,29,196,196,4,98
 2025-10-31,ibm-granite/granite-4.0-350m,34,615,615,5,419
@@ -52414,6 +52499,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-350m,77,23578,273168,0,541
 2026-12-10,ibm-granite/granite-4.0-350m,77,23147,273829,0,661
 2026-12-11,ibm-granite/granite-4.0-350m,77,22364,274339,0,510
+2026-12-12,ibm-granite/granite-4.0-350m,77,21981,274986,0,647
 2025-11-11,ibm-granite/granite-4.0-350m-GGUF,0,170,170,0,170
 2025-11-12,ibm-granite/granite-4.0-350m-GGUF,0,228,228,0,58
 2025-11-13,ibm-granite/granite-4.0-350m-GGUF,0,280,280,0,52
@@ -52807,6 +52893,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-350m-GGUF,10,7477,28997,0,117
 2026-12-10,ibm-granite/granite-4.0-350m-GGUF,10,7724,29375,0,378
 2026-12-11,ibm-granite/granite-4.0-350m-GGUF,10,7883,29722,0,347
+2026-12-12,ibm-granite/granite-4.0-350m-GGUF,10,8096,30015,0,293
 2025-10-29,ibm-granite/granite-4.0-350m-base,18,19,19,18,19
 2025-10-30,ibm-granite/granite-4.0-350m-base,21,116,116,3,97
 2025-10-31,ibm-granite/granite-4.0-350m-base,23,178,178,2,62
@@ -53213,6 +53300,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-350m-base,27,3394,113925,0,69
 2026-12-10,ibm-granite/granite-4.0-350m-base,27,3373,113993,0,68
 2026-12-11,ibm-granite/granite-4.0-350m-base,27,3380,114074,0,81
+2026-12-12,ibm-granite/granite-4.0-350m-base,27,3419,114183,0,109
 2025-11-11,ibm-granite/granite-4.0-350m-base-GGUF,0,134,134,0,134
 2025-11-12,ibm-granite/granite-4.0-350m-base-GGUF,0,167,167,0,33
 2025-11-13,ibm-granite/granite-4.0-350m-base-GGUF,0,216,216,0,49
@@ -53606,6 +53694,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-350m-base-GGUF,1,3341,9614,0,35
 2026-12-10,ibm-granite/granite-4.0-350m-base-GGUF,1,3440,9766,0,152
 2026-12-11,ibm-granite/granite-4.0-350m-base-GGUF,1,3584,9944,0,178
+2026-12-12,ibm-granite/granite-4.0-350m-base-GGUF,1,3776,10155,0,211
 2026-03-29,ibm-granite/granite-4.0-3b-vision,9,892,892,9,892
 2026-03-30,ibm-granite/granite-4.0-3b-vision,23,935,935,14,43
 2026-03-31,ibm-granite/granite-4.0-3b-vision,30,1000,1000,7,65
@@ -53862,6 +53951,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-3b-vision,113,3723,380760,0,122
 2026-12-10,ibm-granite/granite-4.0-3b-vision,113,3852,380972,0,212
 2026-12-11,ibm-granite/granite-4.0-3b-vision,113,3770,381026,0,54
+2026-12-12,ibm-granite/granite-4.0-3b-vision,113,3721,381106,0,80
 2025-10-29,ibm-granite/granite-4.0-h-1b,34,36,36,34,36
 2025-10-30,ibm-granite/granite-4.0-h-1b,49,390,390,15,354
 2025-10-31,ibm-granite/granite-4.0-h-1b,70,902,902,21,512
@@ -54268,6 +54358,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-h-1b,150,10402,112346,0,290
 2026-12-10,ibm-granite/granite-4.0-h-1b,150,10570,112618,0,272
 2026-12-11,ibm-granite/granite-4.0-h-1b,150,10536,112779,0,161
+2026-12-12,ibm-granite/granite-4.0-h-1b,150,10560,112976,0,197
 2025-11-11,ibm-granite/granite-4.0-h-1b-GGUF,0,176,176,0,176
 2025-11-12,ibm-granite/granite-4.0-h-1b-GGUF,0,228,228,0,52
 2025-11-13,ibm-granite/granite-4.0-h-1b-GGUF,0,375,375,0,147
@@ -54661,6 +54752,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-h-1b-GGUF,7,8320,34774,0,252
 2026-12-10,ibm-granite/granite-4.0-h-1b-GGUF,7,8470,35023,0,249
 2026-12-11,ibm-granite/granite-4.0-h-1b-GGUF,7,8586,35220,0,197
+2026-12-12,ibm-granite/granite-4.0-h-1b-GGUF,7,9070,35826,0,606
 2025-10-29,ibm-granite/granite-4.0-h-1b-base,23,33,33,23,33
 2025-10-30,ibm-granite/granite-4.0-h-1b-base,25,65,65,2,32
 2025-10-31,ibm-granite/granite-4.0-h-1b-base,27,126,126,2,61
@@ -55067,6 +55159,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-h-1b-base,36,1735,12352,0,42
 2026-12-10,ibm-granite/granite-4.0-h-1b-base,36,1722,12386,0,34
 2026-12-11,ibm-granite/granite-4.0-h-1b-base,36,1708,12413,0,27
+2026-12-12,ibm-granite/granite-4.0-h-1b-base,36,1702,12441,0,28
 2025-11-11,ibm-granite/granite-4.0-h-1b-base-GGUF,0,139,139,0,139
 2025-11-12,ibm-granite/granite-4.0-h-1b-base-GGUF,0,180,180,0,41
 2025-11-13,ibm-granite/granite-4.0-h-1b-base-GGUF,0,233,233,0,53
@@ -55460,6 +55553,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-h-1b-base-GGUF,2,1647,8937,0,25
 2026-12-10,ibm-granite/granite-4.0-h-1b-base-GGUF,2,1662,8975,0,38
 2026-12-11,ibm-granite/granite-4.0-h-1b-base-GGUF,2,1698,9024,0,49
+2026-12-12,ibm-granite/granite-4.0-h-1b-base-GGUF,2,1797,9131,0,107
 2025-10-29,ibm-granite/granite-4.0-h-350m,28,802,802,28,802
 2025-10-30,ibm-granite/granite-4.0-h-350m,35,1103,1103,7,301
 2025-10-31,ibm-granite/granite-4.0-h-350m,46,1676,1676,11,573
@@ -55866,6 +55960,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-h-350m,115,8801,111612,0,155
 2026-12-10,ibm-granite/granite-4.0-h-350m,115,8659,111853,0,241
 2026-12-11,ibm-granite/granite-4.0-h-350m,115,8745,112061,0,208
+2026-12-12,ibm-granite/granite-4.0-h-350m,115,8840,112316,0,255
 2025-11-11,ibm-granite/granite-4.0-h-350m-GGUF,0,154,154,0,154
 2025-11-12,ibm-granite/granite-4.0-h-350m-GGUF,0,195,195,0,41
 2025-11-13,ibm-granite/granite-4.0-h-350m-GGUF,0,266,266,0,71
@@ -56259,6 +56354,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-h-350m-GGUF,5,4988,28929,0,118
 2026-12-10,ibm-granite/granite-4.0-h-350m-GGUF,5,5125,29152,0,223
 2026-12-11,ibm-granite/granite-4.0-h-350m-GGUF,5,5253,29368,0,216
+2026-12-12,ibm-granite/granite-4.0-h-350m-GGUF,5,5247,29568,0,200
 2025-10-29,ibm-granite/granite-4.0-h-350m-base,19,20,20,19,20
 2025-10-30,ibm-granite/granite-4.0-h-350m-base,22,59,59,3,39
 2025-10-31,ibm-granite/granite-4.0-h-350m-base,23,100,100,1,41
@@ -56665,6 +56761,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-h-350m-base,34,1001,23048,0,27
 2026-12-10,ibm-granite/granite-4.0-h-350m-base,34,1012,23075,0,27
 2026-12-11,ibm-granite/granite-4.0-h-350m-base,34,1019,23104,0,29
+2026-12-12,ibm-granite/granite-4.0-h-350m-base,34,1032,23155,0,51
 2025-11-11,ibm-granite/granite-4.0-h-350m-base-GGUF,0,137,137,0,137
 2025-11-12,ibm-granite/granite-4.0-h-350m-base-GGUF,0,171,171,0,34
 2025-11-13,ibm-granite/granite-4.0-h-350m-base-GGUF,0,234,234,0,63
@@ -57058,6 +57155,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-h-350m-base-GGUF,4,2828,9356,0,45
 2026-12-10,ibm-granite/granite-4.0-h-350m-base-GGUF,4,2851,9421,0,65
 2026-12-11,ibm-granite/granite-4.0-h-350m-base-GGUF,4,2879,9468,0,47
+2026-12-12,ibm-granite/granite-4.0-h-350m-base-GGUF,4,3011,9617,0,149
 2025-10-03,ibm-granite/granite-4.0-h-micro,16,866,866,16,866
 2025-10-04,ibm-granite/granite-4.0-h-micro,26,1470,1470,10,604
 2025-10-05,ibm-granite/granite-4.0-h-micro,29,6155,6155,3,4685
@@ -57489,6 +57587,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-h-micro,148,70067,327187,0,3705
 2026-12-10,ibm-granite/granite-4.0-h-micro,148,70361,327608,0,421
 2026-12-11,ibm-granite/granite-4.0-h-micro,148,70463,327879,0,271
+2026-12-12,ibm-granite/granite-4.0-h-micro,148,70624,328158,0,279
 2025-10-03,ibm-granite/granite-4.0-h-micro-GGUF,1,134,134,1,134
 2025-10-04,ibm-granite/granite-4.0-h-micro-GGUF,3,636,636,2,502
 2025-10-05,ibm-granite/granite-4.0-h-micro-GGUF,3,972,972,0,336
@@ -57920,6 +58019,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-h-micro-GGUF,23,14274,65122,0,221
 2026-12-10,ibm-granite/granite-4.0-h-micro-GGUF,23,14895,65813,0,691
 2026-12-11,ibm-granite/granite-4.0-h-micro-GGUF,23,15031,66145,0,332
+2026-12-12,ibm-granite/granite-4.0-h-micro-GGUF,23,15592,66912,0,767
 2025-10-03,ibm-granite/granite-4.0-h-micro-base,8,114,114,8,114
 2025-10-04,ibm-granite/granite-4.0-h-micro-base,11,169,169,3,55
 2025-10-05,ibm-granite/granite-4.0-h-micro-base,12,314,314,1,145
@@ -58351,6 +58451,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-h-micro-base,35,773,80774,0,24
 2026-12-10,ibm-granite/granite-4.0-h-micro-base,35,771,80796,0,22
 2026-12-11,ibm-granite/granite-4.0-h-micro-base,35,771,80829,0,33
+2026-12-12,ibm-granite/granite-4.0-h-micro-base,35,790,80864,0,35
 2025-10-03,ibm-granite/granite-4.0-h-micro-base-GGUF,0,125,125,0,125
 2025-10-04,ibm-granite/granite-4.0-h-micro-base-GGUF,0,304,304,0,179
 2025-10-05,ibm-granite/granite-4.0-h-micro-base-GGUF,0,430,430,0,126
@@ -58782,6 +58883,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-h-micro-base-GGUF,1,4708,12217,0,56
 2026-12-10,ibm-granite/granite-4.0-h-micro-base-GGUF,1,4753,12293,0,76
 2026-12-11,ibm-granite/granite-4.0-h-micro-base-GGUF,1,4821,12375,0,82
+2026-12-12,ibm-granite/granite-4.0-h-micro-base-GGUF,1,5025,12595,0,220
 2025-10-03,ibm-granite/granite-4.0-h-small,46,520,520,46,520
 2025-10-04,ibm-granite/granite-4.0-h-small,94,919,919,48,399
 2025-10-05,ibm-granite/granite-4.0-h-small,103,2025,2025,9,1106
@@ -59213,6 +59315,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-h-small,313,23696,1895129,0,655
 2026-12-10,ibm-granite/granite-4.0-h-small,313,23817,1896059,0,930
 2026-12-11,ibm-granite/granite-4.0-h-small,313,24323,1897106,0,1047
+2026-12-12,ibm-granite/granite-4.0-h-small,313,24147,1897977,0,871
 2025-10-03,ibm-granite/granite-4.0-h-small-FP8,1,0,0,1,0
 2025-10-04,ibm-granite/granite-4.0-h-small-FP8,0,242,242,-1,242
 2025-10-05,ibm-granite/granite-4.0-h-small-FP8,0,353,353,0,111
@@ -59644,6 +59747,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-h-small-FP8,5,570,104444,0,10
 2026-12-10,ibm-granite/granite-4.0-h-small-FP8,5,565,104449,0,5
 2026-12-11,ibm-granite/granite-4.0-h-small-FP8,5,567,104460,0,11
+2026-12-12,ibm-granite/granite-4.0-h-small-FP8,5,557,104469,0,9
 2025-10-03,ibm-granite/granite-4.0-h-small-GGUF,1,73,73,1,73
 2025-10-04,ibm-granite/granite-4.0-h-small-GGUF,5,898,898,4,825
 2025-10-05,ibm-granite/granite-4.0-h-small-GGUF,7,2773,2773,2,1875
@@ -60075,6 +60179,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-h-small-GGUF,24,9275,53784,0,159
 2026-12-10,ibm-granite/granite-4.0-h-small-GGUF,24,9540,54139,0,355
 2026-12-11,ibm-granite/granite-4.0-h-small-GGUF,24,9487,54321,0,182
+2026-12-12,ibm-granite/granite-4.0-h-small-GGUF,24,9612,54556,0,235
 2025-10-03,ibm-granite/granite-4.0-h-small-base,11,87,87,11,87
 2025-10-04,ibm-granite/granite-4.0-h-small-base,18,113,113,7,26
 2025-10-05,ibm-granite/granite-4.0-h-small-base,19,208,208,1,95
@@ -60506,6 +60611,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-h-small-base,47,512,20999,0,13
 2026-12-10,ibm-granite/granite-4.0-h-small-base,47,510,21010,0,11
 2026-12-11,ibm-granite/granite-4.0-h-small-base,47,511,21025,0,15
+2026-12-12,ibm-granite/granite-4.0-h-small-base,47,516,21050,0,25
 2025-10-03,ibm-granite/granite-4.0-h-small-base-GGUF,1,41,41,1,41
 2025-10-04,ibm-granite/granite-4.0-h-small-base-GGUF,1,400,400,0,359
 2025-10-05,ibm-granite/granite-4.0-h-small-base-GGUF,1,570,570,0,170
@@ -60937,6 +61043,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-h-small-base-GGUF,4,2665,10164,0,10
 2026-12-10,ibm-granite/granite-4.0-h-small-base-GGUF,4,2658,10184,0,20
 2026-12-11,ibm-granite/granite-4.0-h-small-base-GGUF,4,2679,10214,0,30
+2026-12-12,ibm-granite/granite-4.0-h-small-base-GGUF,4,2745,10282,0,68
 2025-10-03,ibm-granite/granite-4.0-h-tiny,20,882,882,20,882
 2025-10-04,ibm-granite/granite-4.0-h-tiny,35,1378,1378,15,496
 2025-10-05,ibm-granite/granite-4.0-h-tiny,48,3261,3261,13,1883
@@ -61368,6 +61475,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-h-tiny,219,48107,1182157,0,2511
 2026-12-10,ibm-granite/granite-4.0-h-tiny,219,49155,1184510,0,2353
 2026-12-11,ibm-granite/granite-4.0-h-tiny,219,50377,1187098,0,2588
+2026-12-12,ibm-granite/granite-4.0-h-tiny,219,51209,1189731,0,2633
 2025-10-03,ibm-granite/granite-4.0-h-tiny-GGUF,2,139,139,2,139
 2025-10-04,ibm-granite/granite-4.0-h-tiny-GGUF,4,1179,1179,2,1040
 2025-10-05,ibm-granite/granite-4.0-h-tiny-GGUF,5,2093,2093,1,914
@@ -61799,6 +61907,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-h-tiny-GGUF,29,33210,106353,0,2395
 2026-12-10,ibm-granite/granite-4.0-h-tiny-GGUF,29,33809,107270,0,917
 2026-12-11,ibm-granite/granite-4.0-h-tiny-GGUF,29,33747,108320,0,1050
+2026-12-12,ibm-granite/granite-4.0-h-tiny-GGUF,29,34301,109594,0,1274
 2025-10-03,ibm-granite/granite-4.0-h-tiny-base,6,87,87,6,87
 2025-10-04,ibm-granite/granite-4.0-h-tiny-base,9,184,184,3,97
 2025-10-05,ibm-granite/granite-4.0-h-tiny-base,9,279,279,0,95
@@ -62230,6 +62339,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-h-tiny-base,34,2888,28370,0,29
 2026-12-10,ibm-granite/granite-4.0-h-tiny-base,34,2867,28389,0,19
 2026-12-11,ibm-granite/granite-4.0-h-tiny-base,34,2912,28479,0,90
+2026-12-12,ibm-granite/granite-4.0-h-tiny-base,34,2892,28513,0,34
 2025-10-03,ibm-granite/granite-4.0-h-tiny-base-GGUF,0,121,121,0,121
 2025-10-04,ibm-granite/granite-4.0-h-tiny-base-GGUF,0,276,276,0,155
 2025-10-05,ibm-granite/granite-4.0-h-tiny-base-GGUF,0,427,427,0,151
@@ -62661,6 +62771,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-h-tiny-base-GGUF,3,6064,15183,0,75
 2026-12-10,ibm-granite/granite-4.0-h-tiny-base-GGUF,3,5877,15223,0,40
 2026-12-11,ibm-granite/granite-4.0-h-tiny-base-GGUF,3,5916,15309,0,86
+2026-12-12,ibm-granite/granite-4.0-h-tiny-base-GGUF,3,6052,15471,0,162
 2025-10-03,ibm-granite/granite-4.0-micro,35,1502,1502,35,1502
 2025-10-04,ibm-granite/granite-4.0-micro,72,1891,1891,37,389
 2025-10-05,ibm-granite/granite-4.0-micro,85,3209,3209,13,1318
@@ -63092,6 +63203,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-micro,275,19974,1306063,0,963
 2026-12-10,ibm-granite/granite-4.0-micro,275,19833,1307064,0,1001
 2026-12-11,ibm-granite/granite-4.0-micro,275,20513,1308378,0,1314
+2026-12-12,ibm-granite/granite-4.0-micro,275,20998,1310149,0,1771
 2025-10-03,ibm-granite/granite-4.0-micro-GGUF,0,136,136,0,136
 2025-10-04,ibm-granite/granite-4.0-micro-GGUF,3,836,836,3,700
 2025-10-05,ibm-granite/granite-4.0-micro-GGUF,4,1418,1418,1,582
@@ -63523,6 +63635,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-micro-GGUF,22,18863,89713,0,264
 2026-12-10,ibm-granite/granite-4.0-micro-GGUF,22,19141,90858,0,1145
 2026-12-11,ibm-granite/granite-4.0-micro-GGUF,22,19423,91387,0,529
+2026-12-12,ibm-granite/granite-4.0-micro-GGUF,22,19428,91990,0,603
 2025-10-03,ibm-granite/granite-4.0-micro-base,8,96,96,8,96
 2025-10-04,ibm-granite/granite-4.0-micro-base,12,232,232,4,136
 2025-10-05,ibm-granite/granite-4.0-micro-base,12,414,414,0,182
@@ -63954,6 +64067,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-micro-base,41,12415,241517,0,441
 2026-12-10,ibm-granite/granite-4.0-micro-base,41,12831,242060,0,543
 2026-12-11,ibm-granite/granite-4.0-micro-base,41,13432,242765,0,705
+2026-12-12,ibm-granite/granite-4.0-micro-base,41,14066,243537,0,772
 2025-10-03,ibm-granite/granite-4.0-micro-base-GGUF,0,120,120,0,120
 2025-10-04,ibm-granite/granite-4.0-micro-base-GGUF,0,330,330,0,210
 2025-10-05,ibm-granite/granite-4.0-micro-base-GGUF,0,459,459,0,129
@@ -64385,6 +64499,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-micro-base-GGUF,5,18076,29263,0,71
 2026-12-10,ibm-granite/granite-4.0-micro-base-GGUF,5,18103,29357,0,94
 2026-12-11,ibm-granite/granite-4.0-micro-base-GGUF,5,18148,29437,0,80
+2026-12-12,ibm-granite/granite-4.0-micro-base-GGUF,5,18232,29605,0,168
 2025-05-03,ibm-granite/granite-4.0-tiny-base-preview,4,6,6,4,6
 2025-05-04,ibm-granite/granite-4.0-tiny-base-preview,5,6,6,1,0
 2025-05-05,ibm-granite/granite-4.0-tiny-base-preview,9,7,7,4,1
@@ -64969,6 +65084,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-tiny-base-preview,34,406,5895,0,21
 2026-12-10,ibm-granite/granite-4.0-tiny-base-preview,34,404,5908,0,13
 2026-12-11,ibm-granite/granite-4.0-tiny-base-preview,34,413,5929,0,21
+2026-12-12,ibm-granite/granite-4.0-tiny-base-preview,34,412,5942,0,13
 2025-08-13,ibm-granite/granite-4.0-tiny-base-preview-GGUF,0,0,0,0,0
 2025-08-14,ibm-granite/granite-4.0-tiny-base-preview-GGUF,0,0,0,0,0
 2025-08-15,ibm-granite/granite-4.0-tiny-base-preview-GGUF,0,612,612,0,612
@@ -65451,6 +65567,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-tiny-base-preview-GGUF,2,600,7530,0,64
 2026-12-10,ibm-granite/granite-4.0-tiny-base-preview-GGUF,2,595,7545,0,15
 2026-12-11,ibm-granite/granite-4.0-tiny-base-preview-GGUF,2,608,7562,0,17
+2026-12-12,ibm-granite/granite-4.0-tiny-base-preview-GGUF,2,661,7618,0,56
 2025-05-03,ibm-granite/granite-4.0-tiny-preview,28,63,63,28,63
 2025-05-04,ibm-granite/granite-4.0-tiny-preview,47,63,63,19,0
 2025-05-05,ibm-granite/granite-4.0-tiny-preview,64,81,81,17,18
@@ -66035,6 +66152,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-tiny-preview,182,8807,1252345,0,802
 2026-12-10,ibm-granite/granite-4.0-tiny-preview,182,9730,1253369,0,1024
 2026-12-11,ibm-granite/granite-4.0-tiny-preview,182,10353,1254164,0,795
+2026-12-12,ibm-granite/granite-4.0-tiny-preview,182,10680,1254638,0,474
 2025-08-13,ibm-granite/granite-4.0-tiny-preview-GGUF,1,0,0,1,0
 2025-08-14,ibm-granite/granite-4.0-tiny-preview-GGUF,1,0,0,0,0
 2025-08-15,ibm-granite/granite-4.0-tiny-preview-GGUF,1,1139,1139,0,1139
@@ -66517,6 +66635,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.0-tiny-preview-GGUF,6,1732,18203,0,37
 2026-12-10,ibm-granite/granite-4.0-tiny-preview-GGUF,6,1702,18235,0,32
 2026-12-11,ibm-granite/granite-4.0-tiny-preview-GGUF,6,1734,18277,0,42
+2026-12-12,ibm-granite/granite-4.0-tiny-preview-GGUF,6,1800,18377,0,100
 2026-04-30,ibm-granite/granite-4.1-30b,39,124,124,39,124
 2026-05-01,ibm-granite/granite-4.1-30b,58,411,411,19,287
 2026-05-02,ibm-granite/granite-4.1-30b,69,2010,2010,11,1599
@@ -66741,6 +66860,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.1-30b,149,7703,950308,0,421
 2026-12-10,ibm-granite/granite-4.1-30b,149,7794,950570,0,262
 2026-12-11,ibm-granite/granite-4.1-30b,149,8016,950945,0,375
+2026-12-12,ibm-granite/granite-4.1-30b,149,8057,951307,0,362
 2026-05-09,ibm-granite/granite-4.1-30b-GGUF,1,29,29,1,29
 2026-05-10,ibm-granite/granite-4.1-30b-GGUF,1,117,117,0,88
 2026-05-11,ibm-granite/granite-4.1-30b-GGUF,1,200,200,0,83
@@ -66956,6 +67076,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.1-30b-GGUF,8,3346,31799,0,41
 2026-12-10,ibm-granite/granite-4.1-30b-GGUF,8,3351,31859,0,60
 2026-12-11,ibm-granite/granite-4.1-30b-GGUF,8,3379,31937,0,78
+2026-12-12,ibm-granite/granite-4.1-30b-GGUF,8,3493,32065,0,128
 2026-04-30,ibm-granite/granite-4.1-30b-base,17,4,4,17,4
 2026-05-01,ibm-granite/granite-4.1-30b-base,18,29,29,1,25
 2026-05-02,ibm-granite/granite-4.1-30b-base,21,111,111,3,82
@@ -67180,6 +67301,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.1-30b-base,30,2004,18881,0,42
 2026-12-10,ibm-granite/granite-4.1-30b-base,30,2045,18963,0,82
 2026-12-11,ibm-granite/granite-4.1-30b-base,30,2055,19019,0,56
+2026-12-12,ibm-granite/granite-4.1-30b-base,30,2090,19096,0,77
 2026-04-30,ibm-granite/granite-4.1-30b-fp8,5,0,0,5,0
 2026-05-01,ibm-granite/granite-4.1-30b-fp8,5,218,218,0,218
 2026-05-02,ibm-granite/granite-4.1-30b-fp8,5,1167,1167,0,949
@@ -67404,6 +67526,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.1-30b-fp8,7,461878,496882,0,22409
 2026-12-10,ibm-granite/granite-4.1-30b-fp8,7,484010,519067,0,22185
 2026-12-11,ibm-granite/granite-4.1-30b-fp8,7,505226,540323,0,21256
+2026-12-12,ibm-granite/granite-4.1-30b-fp8,7,528156,563274,0,22951
 2026-04-30,ibm-granite/granite-4.1-3b,27,137,137,27,137
 2026-05-01,ibm-granite/granite-4.1-3b,37,406,406,10,269
 2026-05-02,ibm-granite/granite-4.1-3b,42,1453,1453,5,1047
@@ -67628,6 +67751,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.1-3b,118,163595,2474346,0,1459
 2026-12-10,ibm-granite/granite-4.1-3b,118,150138,2475377,0,1031
 2026-12-11,ibm-granite/granite-4.1-3b,118,134299,2476590,0,1213
+2026-12-12,ibm-granite/granite-4.1-3b,118,116765,2477532,0,942
 2026-05-09,ibm-granite/granite-4.1-3b-GGUF,0,194,194,0,194
 2026-05-10,ibm-granite/granite-4.1-3b-GGUF,0,298,298,0,104
 2026-05-11,ibm-granite/granite-4.1-3b-GGUF,0,374,374,0,76
@@ -67843,6 +67967,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.1-3b-GGUF,15,16061,294144,1,288
 2026-12-10,ibm-granite/granite-4.1-3b-GGUF,15,16365,294992,0,848
 2026-12-11,ibm-granite/granite-4.1-3b-GGUF,15,16548,295644,0,652
+2026-12-12,ibm-granite/granite-4.1-3b-GGUF,15,16530,295976,0,332
 2026-04-30,ibm-granite/granite-4.1-3b-base,14,21,21,14,21
 2026-05-01,ibm-granite/granite-4.1-3b-base,14,55,55,0,34
 2026-05-02,ibm-granite/granite-4.1-3b-base,16,234,234,2,179
@@ -68067,6 +68192,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.1-3b-base,27,9148,118148,0,348
 2026-12-10,ibm-granite/granite-4.1-3b-base,27,9107,118351,0,203
 2026-12-11,ibm-granite/granite-4.1-3b-base,27,9632,119452,0,1101
+2026-12-12,ibm-granite/granite-4.1-3b-base,27,10684,121175,0,1723
 2026-04-30,ibm-granite/granite-4.1-3b-fp8,5,0,0,5,0
 2026-05-01,ibm-granite/granite-4.1-3b-fp8,5,103,103,0,103
 2026-05-02,ibm-granite/granite-4.1-3b-fp8,5,907,907,0,804
@@ -68291,6 +68417,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.1-3b-fp8,8,1448,17327,0,28
 2026-12-10,ibm-granite/granite-4.1-3b-fp8,8,1443,17365,0,38
 2026-12-11,ibm-granite/granite-4.1-3b-fp8,8,1434,17402,0,37
+2026-12-12,ibm-granite/granite-4.1-3b-fp8,8,1421,17429,0,27
 2026-11-13,ibm-granite/granite-4.1-3b-llmon-preview,7,1584,1774,7,1774
 2026-11-14,ibm-granite/granite-4.1-3b-llmon-preview,12,1771,1961,5,187
 2026-11-15,ibm-granite/granite-4.1-3b-llmon-preview,17,2031,2221,5,260
@@ -68319,6 +68446,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.1-3b-llmon-preview,18,3996,5768,0,215
 2026-12-10,ibm-granite/granite-4.1-3b-llmon-preview,18,4094,5868,0,100
 2026-12-11,ibm-granite/granite-4.1-3b-llmon-preview,18,4149,5923,0,55
+2026-12-12,ibm-granite/granite-4.1-3b-llmon-preview,18,4063,5977,0,54
 2026-04-14,ibm-granite/granite-4.1-8b,10,0,0,10,0
 2026-04-15,ibm-granite/granite-4.1-8b,12,75,75,2,75
 2026-04-16,ibm-granite/granite-4.1-8b,12,100,100,0,25
@@ -68559,6 +68687,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.1-8b,257,21737,6243243,0,554
 2026-12-10,ibm-granite/granite-4.1-8b,258,20985,6243794,1,551
 2026-12-11,ibm-granite/granite-4.1-8b,258,20336,6244289,0,495
+2026-12-12,ibm-granite/granite-4.1-8b,258,19918,6244682,0,393
 2026-05-09,ibm-granite/granite-4.1-8b-GGUF,0,179,179,0,179
 2026-05-10,ibm-granite/granite-4.1-8b-GGUF,0,294,294,0,115
 2026-05-11,ibm-granite/granite-4.1-8b-GGUF,0,441,441,0,147
@@ -68774,6 +68903,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.1-8b-GGUF,12,12421,51844,0,226
 2026-12-10,ibm-granite/granite-4.1-8b-GGUF,12,12825,52651,0,807
 2026-12-11,ibm-granite/granite-4.1-8b-GGUF,12,11864,52800,0,149
+2026-12-12,ibm-granite/granite-4.1-8b-GGUF,12,11935,53005,0,205
 2026-04-30,ibm-granite/granite-4.1-8b-base,15,16,16,15,16
 2026-05-01,ibm-granite/granite-4.1-8b-base,16,88,88,1,72
 2026-05-02,ibm-granite/granite-4.1-8b-base,19,252,252,3,164
@@ -68998,6 +69128,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.1-8b-base,29,4392,70558,0,61
 2026-12-10,ibm-granite/granite-4.1-8b-base,29,4357,70619,0,61
 2026-12-11,ibm-granite/granite-4.1-8b-base,29,4357,70715,0,96
+2026-12-12,ibm-granite/granite-4.1-8b-base,29,4342,70812,0,97
 2026-04-28,ibm-granite/granite-4.1-8b-fp8,0,8,8,0,8
 2026-04-29,ibm-granite/granite-4.1-8b-fp8,1,18,18,1,10
 2026-04-30,ibm-granite/granite-4.1-8b-fp8,7,18,18,6,0
@@ -69224,6 +69355,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.1-8b-fp8,14,2757,150144,0,83
 2026-12-10,ibm-granite/granite-4.1-8b-fp8,14,2767,150252,0,108
 2026-12-11,ibm-granite/granite-4.1-8b-fp8,14,2736,150338,0,86
+2026-12-12,ibm-granite/granite-4.1-8b-fp8,14,2717,150483,0,145
 2026-11-13,ibm-granite/granite-4.1-8b-llmon-preview,11,4,18,11,18
 2026-11-14,ibm-granite/granite-4.1-8b-llmon-preview,14,126,140,3,122
 2026-11-15,ibm-granite/granite-4.1-8b-llmon-preview,19,287,301,5,161
@@ -69252,6 +69384,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.1-8b-llmon-preview,20,2492,2510,0,154
 2026-12-10,ibm-granite/granite-4.1-8b-llmon-preview,20,2556,2574,0,64
 2026-12-11,ibm-granite/granite-4.1-8b-llmon-preview,20,2614,2632,0,58
+2026-12-12,ibm-granite/granite-4.1-8b-llmon-preview,20,2578,2683,0,51
 2026-08-26,ibm-granite/granite-4.2-30b,37,287,287,37,287
 2026-08-27,ibm-granite/granite-4.2-30b,73,1791,1791,36,1504
 2026-08-28,ibm-granite/granite-4.2-30b,82,1791,1791,9,0
@@ -69359,6 +69492,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-30b,157,26986,118531,1,3441
 2026-12-10,ibm-granite/granite-4.2-30b,158,27744,120179,1,1648
 2026-12-11,ibm-granite/granite-4.2-30b,158,28270,121688,0,1509
+2026-12-12,ibm-granite/granite-4.2-30b,158,28625,123296,0,1608
 2026-08-26,ibm-granite/granite-4.2-30b-GGUF,5,335,335,5,335
 2026-08-27,ibm-granite/granite-4.2-30b-GGUF,11,6270,6270,6,5935
 2026-08-28,ibm-granite/granite-4.2-30b-GGUF,11,6270,6270,0,0
@@ -69466,6 +69600,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-30b-GGUF,31,286796,1072892,1,21066
 2026-12-10,ibm-granite/granite-4.2-30b-GGUF,31,290775,1084394,0,11502
 2026-12-11,ibm-granite/granite-4.2-30b-GGUF,32,294404,1095375,1,10981
+2026-12-12,ibm-granite/granite-4.2-30b-GGUF,32,300328,1109151,0,13776
 2026-09-04,ibm-granite/granite-4.2-30b-bf16-mlx,0,0,0,0,0
 2026-09-05,ibm-granite/granite-4.2-30b-bf16-mlx,0,12,12,0,12
 2026-09-06,ibm-granite/granite-4.2-30b-bf16-mlx,0,23,23,0,11
@@ -69564,6 +69699,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-30b-bf16-mlx,1,668,1909,0,45
 2026-12-10,ibm-granite/granite-4.2-30b-bf16-mlx,1,659,1925,0,16
 2026-12-11,ibm-granite/granite-4.2-30b-bf16-mlx,1,650,1942,0,17
+2026-12-12,ibm-granite/granite-4.2-30b-bf16-mlx,1,653,1961,0,19
 2026-08-26,ibm-granite/granite-4.2-30b-fp8,0,2,2,0,2
 2026-08-27,ibm-granite/granite-4.2-30b-fp8,2,345,345,2,343
 2026-08-28,ibm-granite/granite-4.2-30b-fp8,2,345,345,0,0
@@ -69671,6 +69807,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-30b-fp8,5,3083,9415,0,237
 2026-12-10,ibm-granite/granite-4.2-30b-fp8,5,3027,9494,0,79
 2026-12-11,ibm-granite/granite-4.2-30b-fp8,5,3093,9667,0,173
+2026-12-12,ibm-granite/granite-4.2-30b-fp8,5,3127,9805,0,138
 2026-08-26,ibm-granite/granite-4.2-30b-mxfp4,1,0,0,1,0
 2026-08-27,ibm-granite/granite-4.2-30b-mxfp4,2,18,18,1,18
 2026-08-28,ibm-granite/granite-4.2-30b-mxfp4,2,18,18,0,0
@@ -69778,6 +69915,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-30b-mxfp4,4,2466,5989,0,159
 2026-12-10,ibm-granite/granite-4.2-30b-mxfp4,4,2450,6060,0,71
 2026-12-11,ibm-granite/granite-4.2-30b-mxfp4,4,2441,6144,0,84
+2026-12-12,ibm-granite/granite-4.2-30b-mxfp4,4,2444,6224,0,80
 2026-08-26,ibm-granite/granite-4.2-30b-nvfp4,0,0,0,0,0
 2026-08-27,ibm-granite/granite-4.2-30b-nvfp4,2,109,109,2,109
 2026-08-28,ibm-granite/granite-4.2-30b-nvfp4,2,109,109,0,0
@@ -69885,6 +70023,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-30b-nvfp4,3,2493,10444,0,160
 2026-12-10,ibm-granite/granite-4.2-30b-nvfp4,3,2482,10517,0,73
 2026-12-11,ibm-granite/granite-4.2-30b-nvfp4,3,2465,10599,0,82
+2026-12-12,ibm-granite/granite-4.2-30b-nvfp4,3,2460,10678,0,79
 2026-09-04,ibm-granite/granite-4.2-30b-q4-mlx,1,0,0,1,0
 2026-09-05,ibm-granite/granite-4.2-30b-q4-mlx,1,31,31,0,31
 2026-09-06,ibm-granite/granite-4.2-30b-q4-mlx,1,61,61,0,30
@@ -69983,6 +70122,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-30b-q4-mlx,1,809,2640,0,59
 2026-12-10,ibm-granite/granite-4.2-30b-q4-mlx,1,799,2656,0,16
 2026-12-11,ibm-granite/granite-4.2-30b-q4-mlx,2,791,2682,1,26
+2026-12-12,ibm-granite/granite-4.2-30b-q4-mlx,2,832,2743,0,61
 2026-09-04,ibm-granite/granite-4.2-30b-q8-mlx,1,0,0,1,0
 2026-09-05,ibm-granite/granite-4.2-30b-q8-mlx,1,27,27,0,27
 2026-09-06,ibm-granite/granite-4.2-30b-q8-mlx,1,53,53,0,26
@@ -70081,6 +70221,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-30b-q8-mlx,1,745,2302,0,48
 2026-12-10,ibm-granite/granite-4.2-30b-q8-mlx,1,739,2318,0,16
 2026-12-11,ibm-granite/granite-4.2-30b-q8-mlx,2,730,2337,1,19
+2026-12-12,ibm-granite/granite-4.2-30b-q8-mlx,2,776,2400,0,63
 2026-08-26,ibm-granite/granite-4.2-3b,20,653,653,20,653
 2026-08-27,ibm-granite/granite-4.2-3b,42,3069,3069,22,2416
 2026-08-28,ibm-granite/granite-4.2-3b,48,3069,3069,6,0
@@ -70188,6 +70329,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-3b,144,40762,155839,0,2846
 2026-12-10,ibm-granite/granite-4.2-3b,145,39323,157812,1,1973
 2026-12-11,ibm-granite/granite-4.2-3b,145,38609,159136,0,1324
+2026-12-12,ibm-granite/granite-4.2-3b,145,37901,160712,0,1576
 2026-08-26,ibm-granite/granite-4.2-3b-GGUF,2,358,358,2,358
 2026-08-27,ibm-granite/granite-4.2-3b-GGUF,9,9501,9501,7,9143
 2026-08-28,ibm-granite/granite-4.2-3b-GGUF,9,9501,9501,0,0
@@ -70295,6 +70437,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-3b-GGUF,54,309917,1099112,0,24655
 2026-12-10,ibm-granite/granite-4.2-3b-GGUF,55,316456,1113878,1,14766
 2026-12-11,ibm-granite/granite-4.2-3b-GGUF,55,322429,1127979,0,14101
+2026-12-12,ibm-granite/granite-4.2-3b-GGUF,55,326993,1142151,0,14172
 2026-09-04,ibm-granite/granite-4.2-3b-bf16-mlx,0,0,0,0,0
 2026-09-05,ibm-granite/granite-4.2-3b-bf16-mlx,0,16,16,0,16
 2026-09-06,ibm-granite/granite-4.2-3b-bf16-mlx,0,28,28,0,12
@@ -70393,6 +70536,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-3b-bf16-mlx,1,637,1765,0,56
 2026-12-10,ibm-granite/granite-4.2-3b-bf16-mlx,1,636,1787,0,22
 2026-12-11,ibm-granite/granite-4.2-3b-bf16-mlx,1,628,1805,0,18
+2026-12-12,ibm-granite/granite-4.2-3b-bf16-mlx,1,627,1822,0,17
 2026-08-26,ibm-granite/granite-4.2-3b-fp8,2,0,0,2,0
 2026-08-27,ibm-granite/granite-4.2-3b-fp8,2,137,137,0,137
 2026-08-28,ibm-granite/granite-4.2-3b-fp8,2,137,137,0,0
@@ -70500,6 +70644,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-3b-fp8,4,2893,7300,0,267
 2026-12-10,ibm-granite/granite-4.2-3b-fp8,4,3068,7564,0,264
 2026-12-11,ibm-granite/granite-4.2-3b-fp8,4,3189,7803,0,239
+2026-12-12,ibm-granite/granite-4.2-3b-fp8,4,3262,7975,0,172
 2026-08-26,ibm-granite/granite-4.2-3b-mxfp4,1,0,0,1,0
 2026-08-27,ibm-granite/granite-4.2-3b-mxfp4,1,21,21,0,21
 2026-08-28,ibm-granite/granite-4.2-3b-mxfp4,1,21,21,0,0
@@ -70607,6 +70752,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-3b-mxfp4,3,2689,6474,0,153
 2026-12-10,ibm-granite/granite-4.2-3b-mxfp4,3,2676,6546,0,72
 2026-12-11,ibm-granite/granite-4.2-3b-mxfp4,3,2651,6622,0,76
+2026-12-12,ibm-granite/granite-4.2-3b-mxfp4,3,2623,6703,0,81
 2026-08-26,ibm-granite/granite-4.2-3b-nvfp4,0,2,2,0,2
 2026-08-27,ibm-granite/granite-4.2-3b-nvfp4,1,17,17,1,15
 2026-08-28,ibm-granite/granite-4.2-3b-nvfp4,1,17,17,0,0
@@ -70714,6 +70860,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-3b-nvfp4,2,2362,6544,0,147
 2026-12-10,ibm-granite/granite-4.2-3b-nvfp4,2,2347,6614,0,70
 2026-12-11,ibm-granite/granite-4.2-3b-nvfp4,2,2326,6693,0,79
+2026-12-12,ibm-granite/granite-4.2-3b-nvfp4,2,2330,6776,0,83
 2026-09-04,ibm-granite/granite-4.2-3b-q4-mlx,1,0,0,1,0
 2026-09-05,ibm-granite/granite-4.2-3b-q4-mlx,1,32,32,0,32
 2026-09-06,ibm-granite/granite-4.2-3b-q4-mlx,1,62,62,0,30
@@ -70812,6 +70959,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-3b-q4-mlx,2,1314,3664,0,97
 2026-12-10,ibm-granite/granite-4.2-3b-q4-mlx,2,1299,3708,0,44
 2026-12-11,ibm-granite/granite-4.2-3b-q4-mlx,3,1314,3769,1,61
+2026-12-12,ibm-granite/granite-4.2-3b-q4-mlx,3,1339,3838,0,69
 2026-09-04,ibm-granite/granite-4.2-3b-q8-mlx,0,0,0,0,0
 2026-09-05,ibm-granite/granite-4.2-3b-q8-mlx,0,18,18,0,18
 2026-09-06,ibm-granite/granite-4.2-3b-q8-mlx,0,33,33,0,15
@@ -70910,6 +71058,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-3b-q8-mlx,2,709,2130,0,69
 2026-12-10,ibm-granite/granite-4.2-3b-q8-mlx,2,709,2160,0,30
 2026-12-11,ibm-granite/granite-4.2-3b-q8-mlx,3,704,2179,1,19
+2026-12-12,ibm-granite/granite-4.2-3b-q8-mlx,3,754,2247,0,68
 2026-08-26,ibm-granite/granite-4.2-8b,18,432,432,18,432
 2026-08-27,ibm-granite/granite-4.2-8b,43,2604,2604,25,2172
 2026-08-28,ibm-granite/granite-4.2-8b,48,2604,2604,5,0
@@ -71017,6 +71166,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-8b,137,57002,285984,0,4206
 2026-12-10,ibm-granite/granite-4.2-8b,138,57824,288697,1,2713
 2026-12-11,ibm-granite/granite-4.2-8b,138,59619,295302,0,6605
+2026-12-12,ibm-granite/granite-4.2-8b,138,63155,301082,0,5780
 2026-08-26,ibm-granite/granite-4.2-8b-GGUF,0,341,341,0,341
 2026-08-27,ibm-granite/granite-4.2-8b-GGUF,5,6513,6513,5,6172
 2026-08-28,ibm-granite/granite-4.2-8b-GGUF,6,6513,6513,1,0
@@ -71124,6 +71274,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-8b-GGUF,52,321766,1133925,1,24198
 2026-12-10,ibm-granite/granite-4.2-8b-GGUF,53,329875,1150540,1,16615
 2026-12-11,ibm-granite/granite-4.2-8b-GGUF,56,333934,1162955,3,12415
+2026-12-12,ibm-granite/granite-4.2-8b-GGUF,56,340407,1178102,0,15147
 2026-09-04,ibm-granite/granite-4.2-8b-bf16-mlx,0,0,0,0,0
 2026-09-05,ibm-granite/granite-4.2-8b-bf16-mlx,0,14,14,0,14
 2026-09-06,ibm-granite/granite-4.2-8b-bf16-mlx,0,34,34,0,20
@@ -71222,6 +71373,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-8b-bf16-mlx,1,676,1934,0,52
 2026-12-10,ibm-granite/granite-4.2-8b-bf16-mlx,1,683,1965,0,31
 2026-12-11,ibm-granite/granite-4.2-8b-bf16-mlx,1,674,1981,0,16
+2026-12-12,ibm-granite/granite-4.2-8b-bf16-mlx,1,673,1999,0,18
 2026-08-26,ibm-granite/granite-4.2-8b-fp8,0,0,0,0,0
 2026-08-27,ibm-granite/granite-4.2-8b-fp8,0,483,483,0,483
 2026-08-28,ibm-granite/granite-4.2-8b-fp8,0,483,483,0,0
@@ -71329,6 +71481,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-8b-fp8,3,47172,56046,0,314
 2026-12-10,ibm-granite/granite-4.2-8b-fp8,3,47096,56204,0,158
 2026-12-11,ibm-granite/granite-4.2-8b-fp8,3,47045,56400,0,196
+2026-12-12,ibm-granite/granite-4.2-8b-fp8,3,47088,56605,0,205
 2026-08-26,ibm-granite/granite-4.2-8b-mxfp4,0,0,0,0,0
 2026-08-27,ibm-granite/granite-4.2-8b-mxfp4,0,35,35,0,35
 2026-08-28,ibm-granite/granite-4.2-8b-mxfp4,0,35,35,0,0
@@ -71436,6 +71589,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-8b-mxfp4,1,7909,11838,0,5358
 2026-12-10,ibm-granite/granite-4.2-8b-mxfp4,1,8292,12323,0,485
 2026-12-11,ibm-granite/granite-4.2-8b-mxfp4,1,8284,12415,0,92
+2026-12-12,ibm-granite/granite-4.2-8b-mxfp4,1,8297,12506,0,91
 2026-08-26,ibm-granite/granite-4.2-8b-nvfp4,2,0,0,2,0
 2026-08-27,ibm-granite/granite-4.2-8b-nvfp4,3,30,30,1,30
 2026-08-28,ibm-granite/granite-4.2-8b-nvfp4,3,30,30,0,0
@@ -71543,6 +71697,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-8b-nvfp4,8,2758,8214,0,195
 2026-12-10,ibm-granite/granite-4.2-8b-nvfp4,8,2743,8286,0,72
 2026-12-11,ibm-granite/granite-4.2-8b-nvfp4,8,2724,8370,0,84
+2026-12-12,ibm-granite/granite-4.2-8b-nvfp4,8,2734,8467,0,97
 2026-09-04,ibm-granite/granite-4.2-8b-q4-mlx,0,0,0,0,0
 2026-09-05,ibm-granite/granite-4.2-8b-q4-mlx,0,22,22,0,22
 2026-09-06,ibm-granite/granite-4.2-8b-q4-mlx,0,39,39,0,17
@@ -71641,6 +71796,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-8b-q4-mlx,3,1498,3566,0,131
 2026-12-10,ibm-granite/granite-4.2-8b-q4-mlx,3,1498,3606,0,40
 2026-12-11,ibm-granite/granite-4.2-8b-q4-mlx,4,1582,3736,1,130
+2026-12-12,ibm-granite/granite-4.2-8b-q4-mlx,4,1647,3834,0,98
 2026-09-04,ibm-granite/granite-4.2-8b-q8-mlx,0,0,0,0,0
 2026-09-05,ibm-granite/granite-4.2-8b-q8-mlx,0,22,22,0,22
 2026-09-06,ibm-granite/granite-4.2-8b-q8-mlx,0,38,38,0,16
@@ -71739,6 +71895,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-4.2-8b-q8-mlx,2,831,2367,0,67
 2026-12-10,ibm-granite/granite-4.2-8b-q8-mlx,3,819,2387,1,20
 2026-12-11,ibm-granite/granite-4.2-8b-q8-mlx,4,862,2452,1,65
+2026-12-12,ibm-granite/granite-4.2-8b-q8-mlx,4,885,2501,0,49
 2025-03-03,ibm-granite/granite-7b-base,28,2079,55808,28,55808
 2025-03-09,ibm-granite/granite-7b-base,28,1655,55993,0,185
 2025-03-10,ibm-granite/granite-7b-base,28,1655,55993,0,0
@@ -72375,6 +72532,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-7b-base,29,1050,88363,0,32
 2026-12-10,ibm-granite/granite-7b-base,29,1039,88391,0,28
 2026-12-11,ibm-granite/granite-7b-base,29,1037,88417,0,26
+2026-12-12,ibm-granite/granite-7b-base,29,1044,88445,0,28
 2025-03-03,ibm-granite/granite-7b-instruct,7,1094,99455,7,99455
 2025-03-09,ibm-granite/granite-7b-instruct,7,1704,100096,0,641
 2025-03-10,ibm-granite/granite-7b-instruct,7,1704,100096,0,0
@@ -73011,6 +73169,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-7b-instruct,10,801,133281,0,25
 2026-12-10,ibm-granite/granite-7b-instruct,10,797,133306,0,25
 2026-12-11,ibm-granite/granite-7b-instruct,10,794,133331,0,25
+2026-12-12,ibm-granite/granite-7b-instruct,10,802,133364,0,33
 2025-03-03,ibm-granite/granite-7b-instruct-accelerator,1,38,572,1,572
 2025-03-09,ibm-granite/granite-7b-instruct-accelerator,1,15,575,0,3
 2025-03-10,ibm-granite/granite-7b-instruct-accelerator,1,15,575,0,0
@@ -73647,6 +73806,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-7b-instruct-accelerator,1,137,1483,0,5
 2026-12-10,ibm-granite/granite-7b-instruct-accelerator,1,135,1485,0,2
 2026-12-11,ibm-granite/granite-7b-instruct-accelerator,1,136,1488,0,3
+2026-12-12,ibm-granite/granite-7b-instruct-accelerator,1,136,1491,0,3
 2025-03-03,ibm-granite/granite-8b-code-base-128k,6,309,4448,6,4448
 2025-03-09,ibm-granite/granite-8b-code-base-128k,6,660,4897,0,449
 2025-03-10,ibm-granite/granite-8b-code-base-128k,6,660,4897,0,0
@@ -74283,6 +74443,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-8b-code-base-128k,8,908,16664,0,22
 2026-12-10,ibm-granite/granite-8b-code-base-128k,8,904,16692,0,28
 2026-12-11,ibm-granite/granite-8b-code-base-128k,8,901,16715,0,23
+2026-12-12,ibm-granite/granite-8b-code-base-128k,8,900,16734,0,19
 2025-03-03,ibm-granite/granite-8b-code-base-4k,29,1164,37777,29,37777
 2025-03-09,ibm-granite/granite-8b-code-base-4k,29,522,37954,0,177
 2025-03-10,ibm-granite/granite-8b-code-base-4k,29,522,37954,0,0
@@ -74919,6 +75080,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-8b-code-base-4k,32,2447,70705,0,38
 2026-12-10,ibm-granite/granite-8b-code-base-4k,32,2426,70738,0,33
 2026-12-11,ibm-granite/granite-8b-code-base-4k,32,2394,70765,0,27
+2026-12-12,ibm-granite/granite-8b-code-base-4k,32,2381,70795,0,30
 2025-03-03,ibm-granite/granite-8b-code-base-4k-GGUF,2,84,550,2,550
 2025-03-09,ibm-granite/granite-8b-code-base-4k-GGUF,2,118,587,0,37
 2025-03-10,ibm-granite/granite-8b-code-base-4k-GGUF,2,118,587,0,0
@@ -75555,6 +75717,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-8b-code-base-4k-GGUF,3,110,1769,0,1
 2026-12-10,ibm-granite/granite-8b-code-base-4k-GGUF,3,113,1773,0,4
 2026-12-11,ibm-granite/granite-8b-code-base-4k-GGUF,3,113,1774,0,1
+2026-12-12,ibm-granite/granite-8b-code-base-4k-GGUF,3,140,1802,0,28
 2025-03-03,ibm-granite/granite-8b-code-instruct-128k,19,2705,16656,19,16656
 2025-03-09,ibm-granite/granite-8b-code-instruct-128k,19,2385,16822,0,166
 2025-03-10,ibm-granite/granite-8b-code-instruct-128k,19,2385,16822,0,0
@@ -76191,6 +76354,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-8b-code-instruct-128k,25,2833,99573,0,33
 2026-12-10,ibm-granite/granite-8b-code-instruct-128k,25,2819,99604,0,31
 2026-12-11,ibm-granite/granite-8b-code-instruct-128k,25,2800,99645,0,41
+2026-12-12,ibm-granite/granite-8b-code-instruct-128k,25,2778,99674,0,29
 2025-03-03,ibm-granite/granite-8b-code-instruct-4k,110,2952,57380,110,57380
 2025-03-09,ibm-granite/granite-8b-code-instruct-4k,110,1770,57540,0,160
 2025-03-10,ibm-granite/granite-8b-code-instruct-4k,110,1770,57540,0,0
@@ -76827,6 +76991,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-8b-code-instruct-4k,115,1320,160310,0,41
 2026-12-10,ibm-granite/granite-8b-code-instruct-4k,115,1313,160340,0,30
 2026-12-11,ibm-granite/granite-8b-code-instruct-4k,116,1318,160377,1,37
+2026-12-12,ibm-granite/granite-8b-code-instruct-4k,116,1315,160406,0,29
 2025-03-03,ibm-granite/granite-8b-code-instruct-4k-GGUF,10,1266,8239,10,8239
 2025-03-09,ibm-granite/granite-8b-code-instruct-4k-GGUF,10,1480,8548,0,309
 2025-03-10,ibm-granite/granite-8b-code-instruct-4k-GGUF,10,1480,8548,0,0
@@ -77463,6 +77628,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-8b-code-instruct-4k-GGUF,12,6835,102342,0,227
 2026-12-10,ibm-granite/granite-8b-code-instruct-4k-GGUF,12,6767,102493,0,151
 2026-12-11,ibm-granite/granite-8b-code-instruct-4k-GGUF,12,6713,102695,0,202
+2026-12-12,ibm-granite/granite-8b-code-instruct-4k-GGUF,12,6672,102912,0,217
 2025-03-03,ibm-granite/granite-8b-code-instruct-accelerator,1,19,319,1,319
 2025-03-09,ibm-granite/granite-8b-code-instruct-accelerator,1,12,320,0,1
 2025-03-10,ibm-granite/granite-8b-code-instruct-accelerator,1,12,320,0,0
@@ -78099,6 +78265,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-8b-code-instruct-accelerator,1,161,1221,0,3
 2026-12-10,ibm-granite/granite-8b-code-instruct-accelerator,1,158,1225,0,4
 2026-12-11,ibm-granite/granite-8b-code-instruct-accelerator,1,158,1228,0,3
+2026-12-12,ibm-granite/granite-8b-code-instruct-accelerator,1,157,1231,0,3
 2025-09-18,ibm-granite/granite-docling-258M,119,4,9,119,9
 2025-09-19,ibm-granite/granite-docling-258M,259,593,598,140,589
 2025-09-20,ibm-granite/granite-docling-258M,342,7750,7755,83,7157
@@ -78545,6 +78712,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-docling-258M,1305,649106,3867661,1,1499
 2026-12-10,ibm-granite/granite-docling-258M,1305,621778,3869870,0,2209
 2026-12-11,ibm-granite/granite-docling-258M,1306,593658,3871489,1,1619
+2026-12-12,ibm-granite/granite-docling-258M,1306,569208,3872965,0,1476
 2025-11-11,ibm-granite/granite-docling-258M-GGUF,0,8,8,0,8
 2025-11-12,ibm-granite/granite-docling-258M-GGUF,0,41,41,0,33
 2025-11-13,ibm-granite/granite-docling-258M-GGUF,0,62,62,0,21
@@ -78938,6 +79106,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-docling-258M-GGUF,13,2289,14104,0,121
 2026-12-10,ibm-granite/granite-docling-258M-GGUF,13,2333,14171,0,67
 2026-12-11,ibm-granite/granite-docling-258M-GGUF,13,2363,14245,0,74
+2026-12-12,ibm-granite/granite-docling-258M-GGUF,13,2300,14313,0,68
 2025-09-18,ibm-granite/granite-docling-258M-mlx,12,0,0,12,0
 2025-09-19,ibm-granite/granite-docling-258M-mlx,21,141,141,9,141
 2025-09-20,ibm-granite/granite-docling-258M-mlx,23,407,407,2,266
@@ -79384,6 +79553,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-docling-258M-mlx,109,3924,48294,0,167
 2026-12-10,ibm-granite/granite-docling-258M-mlx,109,3927,48440,0,146
 2026-12-11,ibm-granite/granite-docling-258M-mlx,109,3949,48595,0,155
+2026-12-12,ibm-granite/granite-docling-258M-mlx,109,3972,48742,0,147
 2026-12-01,ibm-granite/granite-docling-v2-2b,207,602,602,207,602
 2026-12-02,ibm-granite/granite-docling-v2-2b,323,3088,3088,116,2486
 2026-12-04,ibm-granite/granite-docling-v2-2b,416,6054,6054,93,2966
@@ -79394,6 +79564,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-docling-v2-2b,941,20747,20747,180,5311
 2026-12-10,ibm-granite/granite-docling-v2-2b,1057,24835,24835,116,4088
 2026-12-11,ibm-granite/granite-docling-v2-2b,1100,28774,28774,43,3939
+2026-12-12,ibm-granite/granite-docling-v2-2b,1128,32946,32946,28,4172
 2026-12-01,ibm-granite/granite-docling-v2-2b-mlx,19,202,202,19,202
 2026-12-02,ibm-granite/granite-docling-v2-2b-mlx,22,569,569,3,367
 2026-12-04,ibm-granite/granite-docling-v2-2b-mlx,26,862,862,4,293
@@ -79404,6 +79575,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-docling-v2-2b-mlx,32,2114,2114,1,371
 2026-12-10,ibm-granite/granite-docling-v2-2b-mlx,35,2443,2443,3,329
 2026-12-11,ibm-granite/granite-docling-v2-2b-mlx,37,2704,2704,2,261
+2026-12-12,ibm-granite/granite-docling-v2-2b-mlx,37,2952,2952,0,248
 2026-12-01,ibm-granite/granite-docling-v2-500m,108,423,465,108,465
 2026-12-02,ibm-granite/granite-docling-v2-500m,135,2371,2413,27,1948
 2026-12-04,ibm-granite/granite-docling-v2-500m,173,4700,4742,38,2329
@@ -79414,6 +79586,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-docling-v2-500m,252,13952,13995,14,1791
 2026-12-10,ibm-granite/granite-docling-v2-500m,262,15236,15279,10,1284
 2026-12-11,ibm-granite/granite-docling-v2-500m,264,16385,16428,2,1149
+2026-12-12,ibm-granite/granite-docling-v2-500m,266,17626,17669,2,1241
 2026-12-01,ibm-granite/granite-docling-v2-500m-mlx,17,198,198,17,198
 2026-12-02,ibm-granite/granite-docling-v2-500m-mlx,20,455,455,3,257
 2026-12-04,ibm-granite/granite-docling-v2-500m-mlx,21,671,671,1,216
@@ -79424,6 +79597,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-docling-v2-500m-mlx,21,1677,1677,0,345
 2026-12-10,ibm-granite/granite-docling-v2-500m-mlx,21,1889,1889,0,212
 2026-12-11,ibm-granite/granite-docling-v2-500m-mlx,22,2035,2035,1,146
+2026-12-12,ibm-granite/granite-docling-v2-500m-mlx,22,2195,2195,0,160
 2025-03-03,ibm-granite/granite-embedding-107m-multilingual,10,2877,9489,10,9489
 2025-03-09,ibm-granite/granite-embedding-107m-multilingual,15,3819,11089,5,1600
 2025-03-10,ibm-granite/granite-embedding-107m-multilingual,15,3819,11089,0,0
@@ -80060,6 +80234,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-embedding-107m-multilingual,55,53053,744598,0,1469
 2026-12-10,ibm-granite/granite-embedding-107m-multilingual,56,50376,746703,1,2105
 2026-12-11,ibm-granite/granite-embedding-107m-multilingual,56,47276,748501,0,1798
+2026-12-12,ibm-granite/granite-embedding-107m-multilingual,56,46994,750103,0,1602
 2025-03-03,ibm-granite/granite-embedding-125m-english,6,10555,32900,6,32900
 2025-03-09,ibm-granite/granite-embedding-125m-english,9,12382,36630,3,3730
 2025-03-10,ibm-granite/granite-embedding-125m-english,9,12382,36630,0,0
@@ -80696,6 +80871,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-embedding-125m-english,38,11647,1159616,0,475
 2026-12-10,ibm-granite/granite-embedding-125m-english,39,9111,1160144,1,528
 2026-12-11,ibm-granite/granite-embedding-125m-english,39,9085,1160633,0,489
+2026-12-12,ibm-granite/granite-embedding-125m-english,39,9151,1161158,0,525
 2025-03-03,ibm-granite/granite-embedding-278m-multilingual,25,20015,40326,25,40326
 2025-03-09,ibm-granite/granite-embedding-278m-multilingual,32,21271,45684,7,5358
 2025-03-10,ibm-granite/granite-embedding-278m-multilingual,32,21271,45684,0,0
@@ -81332,6 +81508,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-embedding-278m-multilingual,86,324481,1437953,0,4234
 2026-12-10,ibm-granite/granite-embedding-278m-multilingual,87,323403,1441422,1,3469
 2026-12-11,ibm-granite/granite-embedding-278m-multilingual,87,317324,1444671,0,3249
+2026-12-12,ibm-granite/granite-embedding-278m-multilingual,87,301346,1448010,0,3339
 2025-03-03,ibm-granite/granite-embedding-30m-english,5,81885,98859,5,98859
 2025-03-09,ibm-granite/granite-embedding-30m-english,9,85833,104225,4,5366
 2025-03-10,ibm-granite/granite-embedding-30m-english,9,85833,104225,0,0
@@ -81968,6 +82145,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-embedding-30m-english,34,45440,2178467,0,994
 2026-12-10,ibm-granite/granite-embedding-30m-english,35,42237,2179734,1,1267
 2026-12-11,ibm-granite/granite-embedding-30m-english,35,42624,2181288,0,1554
+2026-12-12,ibm-granite/granite-embedding-30m-english,35,45335,2184980,0,3692
 2025-03-03,ibm-granite/granite-embedding-30m-sparse,3,308,308,3,308
 2025-03-09,ibm-granite/granite-embedding-30m-sparse,4,2879,2879,1,2571
 2025-03-10,ibm-granite/granite-embedding-30m-sparse,4,2879,2879,0,0
@@ -82604,6 +82782,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-embedding-30m-sparse,28,869,519266,0,20
 2026-12-10,ibm-granite/granite-embedding-30m-sparse,29,816,519280,1,14
 2026-12-11,ibm-granite/granite-embedding-30m-sparse,29,828,519321,0,41
+2026-12-12,ibm-granite/granite-embedding-30m-sparse,29,831,519355,0,34
 2026-04-30,ibm-granite/granite-embedding-311m-multilingual-r2,24,0,0,24,0
 2026-05-01,ibm-granite/granite-embedding-311m-multilingual-r2,41,482,482,17,482
 2026-05-02,ibm-granite/granite-embedding-311m-multilingual-r2,50,4156,4156,9,3674
@@ -82828,6 +83007,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-embedding-311m-multilingual-r2,149,56272,1029199,0,1149
 2026-12-10,ibm-granite/granite-embedding-311m-multilingual-r2,149,56373,1032452,0,3253
 2026-12-11,ibm-granite/granite-embedding-311m-multilingual-r2,149,55614,1034224,0,1772
+2026-12-12,ibm-granite/granite-embedding-311m-multilingual-r2,149,54976,1036198,0,1974
 2026-12-01,ibm-granite/granite-embedding-748m-vision-r2,27,152,160,27,160
 2026-12-02,ibm-granite/granite-embedding-748m-vision-r2,38,324,332,11,172
 2026-12-04,ibm-granite/granite-embedding-748m-vision-r2,75,453,461,37,129
@@ -82838,6 +83018,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-embedding-748m-vision-r2,83,983,991,0,153
 2026-12-10,ibm-granite/granite-embedding-748m-vision-r2,85,1123,1135,2,144
 2026-12-11,ibm-granite/granite-embedding-748m-vision-r2,85,1222,1236,0,101
+2026-12-12,ibm-granite/granite-embedding-748m-vision-r2,85,1321,1343,0,107
 2026-04-30,ibm-granite/granite-embedding-97m-multilingual-r2,33,0,0,33,0
 2026-05-01,ibm-granite/granite-embedding-97m-multilingual-r2,50,163,163,17,163
 2026-05-02,ibm-granite/granite-embedding-97m-multilingual-r2,61,1065,1065,11,902
@@ -83062,6 +83243,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-embedding-97m-multilingual-r2,157,236712,1300698,1,6524
 2026-12-10,ibm-granite/granite-embedding-97m-multilingual-r2,159,234130,1308372,2,7674
 2026-12-11,ibm-granite/granite-embedding-97m-multilingual-r2,159,209439,1315628,0,7256
+2026-12-12,ibm-granite/granite-embedding-97m-multilingual-r2,159,181920,1319187,0,3559
 2025-08-16,ibm-granite/granite-embedding-english-r2,4,0,0,4,0
 2025-08-17,ibm-granite/granite-embedding-english-r2,9,0,0,5,0
 2025-08-18,ibm-granite/granite-embedding-english-r2,9,0,0,0,0
@@ -83541,6 +83723,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-embedding-english-r2,95,54725,706698,0,973
 2026-12-10,ibm-granite/granite-embedding-english-r2,96,54476,707552,1,854
 2026-12-11,ibm-granite/granite-embedding-english-r2,96,54961,708678,0,1126
+2026-12-12,ibm-granite/granite-embedding-english-r2,96,52816,709893,0,1215
 2025-09-09,ibm-granite/granite-embedding-reranker-english-r2,0,0,0,0,0
 2025-09-10,ibm-granite/granite-embedding-reranker-english-r2,0,9,9,0,9
 2025-09-11,ibm-granite/granite-embedding-reranker-english-r2,0,9,9,0,0
@@ -83996,6 +84179,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-embedding-reranker-english-r2,29,10121,222028,0,307
 2026-12-10,ibm-granite/granite-embedding-reranker-english-r2,30,10133,222363,1,335
 2026-12-11,ibm-granite/granite-embedding-reranker-english-r2,30,10203,222690,0,327
+2026-12-12,ibm-granite/granite-embedding-reranker-english-r2,30,10177,222935,0,245
 2025-08-16,ibm-granite/granite-embedding-small-english-r2,3,0,0,3,0
 2025-08-17,ibm-granite/granite-embedding-small-english-r2,7,0,0,4,0
 2025-08-18,ibm-granite/granite-embedding-small-english-r2,7,0,0,0,0
@@ -84475,6 +84659,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-embedding-small-english-r2,93,8516321,43563170,0,350270
 2026-12-10,ibm-granite/granite-embedding-small-english-r2,94,8624285,43902724,1,339554
 2026-12-11,ibm-granite/granite-embedding-small-english-r2,95,8720047,44240518,1,337794
+2026-12-12,ibm-granite/granite-embedding-small-english-r2,97,8846291,44594895,2,354377
 2025-03-03,ibm-granite/granite-geospatial-biomass,43,1954,9922,43,9922
 2025-03-09,ibm-granite/granite-geospatial-biomass,43,2503,11206,0,1284
 2025-03-10,ibm-granite/granite-geospatial-biomass,43,2503,11206,0,0
@@ -85111,6 +85296,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-geospatial-biomass,51,480,16407,0,3
 2026-12-10,ibm-granite/granite-geospatial-biomass,51,663,16593,0,186
 2026-12-11,ibm-granite/granite-geospatial-biomass,51,669,16607,0,14
+2026-12-12,ibm-granite/granite-geospatial-biomass,51,663,16622,0,15
 2025-03-03,ibm-granite/granite-geospatial-canopyheight,17,1907,8287,17,8287
 2025-03-09,ibm-granite/granite-geospatial-canopyheight,18,2458,9517,1,1230
 2025-03-10,ibm-granite/granite-geospatial-canopyheight,18,2458,9517,0,0
@@ -85747,6 +85933,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-geospatial-canopyheight,19,14,11310,0,0
 2026-12-10,ibm-granite/granite-geospatial-canopyheight,19,14,11310,0,0
 2026-12-11,ibm-granite/granite-geospatial-canopyheight,19,14,11310,0,0
+2026-12-12,ibm-granite/granite-geospatial-canopyheight,19,14,11310,0,0
 2025-03-03,ibm-granite/granite-geospatial-land-surface-temperature,17,2086,8390,17,8390
 2025-03-09,ibm-granite/granite-geospatial-land-surface-temperature,17,2656,9699,0,1309
 2025-03-10,ibm-granite/granite-geospatial-land-surface-temperature,17,2656,9699,0,0
@@ -86383,6 +86570,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-geospatial-land-surface-temperature,21,276,15261,0,5
 2026-12-10,ibm-granite/granite-geospatial-land-surface-temperature,21,275,15277,0,16
 2026-12-11,ibm-granite/granite-geospatial-land-surface-temperature,21,271,15285,0,8
+2026-12-12,ibm-granite/granite-geospatial-land-surface-temperature,21,391,15413,0,128
 2025-10-07,ibm-granite/granite-geospatial-ocean,2,11,11,2,11
 2025-10-08,ibm-granite/granite-geospatial-ocean,2,21,21,0,10
 2025-10-09,ibm-granite/granite-geospatial-ocean,2,21,21,0,0
@@ -86810,6 +86998,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-geospatial-ocean,12,213,20118,0,4
 2026-12-10,ibm-granite/granite-geospatial-ocean,12,217,20129,0,11
 2026-12-11,ibm-granite/granite-geospatial-ocean,12,213,20134,0,5
+2026-12-12,ibm-granite/granite-geospatial-ocean,12,214,20141,0,7
 2025-03-03,ibm-granite/granite-geospatial-uki,12,74,733,12,733
 2025-03-09,ibm-granite/granite-geospatial-uki,12,79,741,0,8
 2025-03-10,ibm-granite/granite-geospatial-uki,12,79,741,0,0
@@ -87446,6 +87635,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-geospatial-uki,16,177,3948,0,6
 2026-12-10,ibm-granite/granite-geospatial-uki,16,174,3955,0,7
 2026-12-11,ibm-granite/granite-geospatial-uki,16,169,3957,0,2
+2026-12-12,ibm-granite/granite-geospatial-uki,16,173,3971,0,14
 2025-03-03,ibm-granite/granite-geospatial-uki-flooddetection,14,99,315,14,315
 2025-03-09,ibm-granite/granite-geospatial-uki-flooddetection,14,61,319,0,4
 2025-03-10,ibm-granite/granite-geospatial-uki-flooddetection,14,61,319,0,0
@@ -88082,6 +88272,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-geospatial-uki-flooddetection,22,242,2450,0,3
 2026-12-10,ibm-granite/granite-geospatial-uki-flooddetection,22,242,2452,0,2
 2026-12-11,ibm-granite/granite-geospatial-uki-flooddetection,22,239,2456,0,4
+2026-12-12,ibm-granite/granite-geospatial-uki-flooddetection,22,228,2462,0,6
 2025-03-03,ibm-granite/granite-geospatial-wxc-downscaling,34,176,1054,34,1054
 2025-03-09,ibm-granite/granite-geospatial-wxc-downscaling,34,216,1113,0,59
 2025-03-10,ibm-granite/granite-geospatial-wxc-downscaling,34,216,1113,0,0
@@ -88718,6 +88909,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-geospatial-wxc-downscaling,37,539,6058,0,33
 2026-12-10,ibm-granite/granite-geospatial-wxc-downscaling,37,540,6060,0,2
 2026-12-11,ibm-granite/granite-geospatial-wxc-downscaling,37,571,6094,0,34
+2026-12-12,ibm-granite/granite-geospatial-wxc-downscaling,37,567,6123,0,29
 2025-03-03,ibm-granite/granite-guardian-3.0-2b,19,288,33074,19,33074
 2025-03-09,ibm-granite/granite-guardian-3.0-2b,20,279,33108,1,34
 2025-03-10,ibm-granite/granite-guardian-3.0-2b,20,279,33108,0,0
@@ -89354,6 +89546,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-guardian-3.0-2b,23,2573,122413,0,51
 2026-12-10,ibm-granite/granite-guardian-3.0-2b,23,2591,122467,0,54
 2026-12-11,ibm-granite/granite-guardian-3.0-2b,23,2564,122511,0,44
+2026-12-12,ibm-granite/granite-guardian-3.0-2b,23,2615,122613,0,102
 2025-03-03,ibm-granite/granite-guardian-3.0-8b,33,2571,7473,33,7473
 2025-03-09,ibm-granite/granite-guardian-3.0-8b,33,5013,10185,0,2712
 2025-03-10,ibm-granite/granite-guardian-3.0-8b,33,5013,10185,0,0
@@ -89990,6 +90183,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-guardian-3.0-8b,40,778,214816,0,49
 2026-12-10,ibm-granite/granite-guardian-3.0-8b,40,770,214838,0,22
 2026-12-11,ibm-granite/granite-guardian-3.0-8b,40,771,214863,0,25
+2026-12-12,ibm-granite/granite-guardian-3.0-8b,40,777,214889,0,26
 2025-03-03,ibm-granite/granite-guardian-3.1-2b,8,6745,21310,8,21310
 2025-03-09,ibm-granite/granite-guardian-3.1-2b,8,2616,21802,0,492
 2025-03-10,ibm-granite/granite-guardian-3.1-2b,8,2616,21802,0,0
@@ -90626,6 +90820,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-guardian-3.1-2b,16,2650,94333,0,77
 2026-12-10,ibm-granite/granite-guardian-3.1-2b,16,2672,94431,0,98
 2026-12-11,ibm-granite/granite-guardian-3.1-2b,16,2656,94496,0,65
+2026-12-12,ibm-granite/granite-guardian-3.1-2b,16,2628,94583,0,87
 2025-03-03,ibm-granite/granite-guardian-3.1-8b,13,1214,2622,13,2622
 2025-03-09,ibm-granite/granite-guardian-3.1-8b,13,1124,2778,0,156
 2025-03-10,ibm-granite/granite-guardian-3.1-8b,13,1124,2778,0,0
@@ -91262,6 +91457,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-guardian-3.1-8b,16,1598,36309,0,37
 2026-12-10,ibm-granite/granite-guardian-3.1-8b,16,1595,36352,0,43
 2026-12-11,ibm-granite/granite-guardian-3.1-8b,16,1629,36432,0,80
+2026-12-12,ibm-granite/granite-guardian-3.1-8b,16,1637,36489,0,57
 2025-03-03,ibm-granite/granite-guardian-3.2-3b-a800m,0,73,73,0,73
 2025-03-09,ibm-granite/granite-guardian-3.2-3b-a800m,1,311,311,1,238
 2025-03-10,ibm-granite/granite-guardian-3.2-3b-a800m,1,311,311,0,0
@@ -91898,6 +92094,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-guardian-3.2-3b-a800m,9,3738,85810,0,121
 2026-12-10,ibm-granite/granite-guardian-3.2-3b-a800m,9,3683,85936,0,126
 2026-12-11,ibm-granite/granite-guardian-3.2-3b-a800m,9,3501,86009,0,73
+2026-12-12,ibm-granite/granite-guardian-3.2-3b-a800m,9,3451,86101,0,92
 2025-03-03,ibm-granite/granite-guardian-3.2-5b,1,54,54,1,54
 2025-03-09,ibm-granite/granite-guardian-3.2-5b,6,316,316,5,262
 2025-03-10,ibm-granite/granite-guardian-3.2-5b,6,316,316,0,0
@@ -92534,6 +92731,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-guardian-3.2-5b,14,3607,77131,0,140
 2026-12-10,ibm-granite/granite-guardian-3.2-5b,14,3676,77287,0,156
 2026-12-11,ibm-granite/granite-guardian-3.2-5b,14,3657,77430,0,143
+2026-12-12,ibm-granite/granite-guardian-3.2-5b,14,3599,77522,0,92
 2025-12-23,ibm-granite/granite-guardian-3.2-5b-lora-factuality-correction,0,0,0,0,0
 2025-12-24,ibm-granite/granite-guardian-3.2-5b-lora-factuality-correction,0,0,0,0,0
 2025-12-25,ibm-granite/granite-guardian-3.2-5b-lora-factuality-correction,0,0,0,0,0
@@ -92885,6 +93083,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-guardian-3.2-5b-lora-factuality-correction,2,0,0,0,0
 2026-12-10,ibm-granite/granite-guardian-3.2-5b-lora-factuality-correction,2,0,0,0,0
 2026-12-11,ibm-granite/granite-guardian-3.2-5b-lora-factuality-correction,2,0,0,0,0
+2026-12-12,ibm-granite/granite-guardian-3.2-5b-lora-factuality-correction,2,0,0,0,0
 2025-09-09,ibm-granite/granite-guardian-3.2-5b-lora-harm-categories,1,0,0,1,0
 2025-09-10,ibm-granite/granite-guardian-3.2-5b-lora-harm-categories,2,0,0,1,0
 2025-09-11,ibm-granite/granite-guardian-3.2-5b-lora-harm-categories,2,0,0,0,0
@@ -93340,6 +93539,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-guardian-3.2-5b-lora-harm-categories,3,0,0,0,0
 2026-12-10,ibm-granite/granite-guardian-3.2-5b-lora-harm-categories,3,0,0,0,0
 2026-12-11,ibm-granite/granite-guardian-3.2-5b-lora-harm-categories,3,0,0,0,0
+2026-12-12,ibm-granite/granite-guardian-3.2-5b-lora-harm-categories,3,0,0,0,0
 2025-09-09,ibm-granite/granite-guardian-3.2-5b-lora-harm-correction,6,2,2,6,2
 2025-09-10,ibm-granite/granite-guardian-3.2-5b-lora-harm-correction,9,16,16,3,14
 2025-09-11,ibm-granite/granite-guardian-3.2-5b-lora-harm-correction,9,16,16,0,0
@@ -93795,6 +93995,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-guardian-3.2-5b-lora-harm-correction,24,209,1331,0,5
 2026-12-10,ibm-granite/granite-guardian-3.2-5b-lora-harm-correction,24,208,1334,0,3
 2026-12-11,ibm-granite/granite-guardian-3.2-5b-lora-harm-correction,24,208,1339,0,5
+2026-12-12,ibm-granite/granite-guardian-3.2-5b-lora-harm-correction,24,209,1342,0,3
 2025-12-23,ibm-granite/granite-guardian-3.2-8b-factuality-detection,0,0,0,0,0
 2025-12-24,ibm-granite/granite-guardian-3.2-8b-factuality-detection,0,6,6,0,6
 2025-12-25,ibm-granite/granite-guardian-3.2-8b-factuality-detection,0,6,6,0,0
@@ -94084,6 +94285,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-guardian-3.2-8b-factuality-detection,5,790,6149,0,26
 2026-12-10,ibm-granite/granite-guardian-3.2-8b-factuality-detection,5,786,6172,0,23
 2026-12-11,ibm-granite/granite-guardian-3.2-8b-factuality-detection,5,785,6195,0,23
+2026-12-12,ibm-granite/granite-guardian-3.2-8b-factuality-detection,5,790,6217,0,22
 2025-08-02,ibm-granite/granite-guardian-3.3-8b,4,15,15,4,15
 2025-08-03,ibm-granite/granite-guardian-3.3-8b,5,34,34,1,19
 2025-08-04,ibm-granite/granite-guardian-3.3-8b,6,38,38,1,4
@@ -94577,6 +94779,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-guardian-3.3-8b,36,5995,299010,0,187
 2026-12-10,ibm-granite/granite-guardian-3.3-8b,36,6064,299180,0,170
 2026-12-11,ibm-granite/granite-guardian-3.3-8b,36,6048,299383,0,203
+2026-12-12,ibm-granite/granite-guardian-3.3-8b,36,6008,299501,0,118
 2025-08-13,ibm-granite/granite-guardian-3.3-8b-GGUF,0,0,0,0,0
 2025-08-14,ibm-granite/granite-guardian-3.3-8b-GGUF,0,0,0,0,0
 2025-08-15,ibm-granite/granite-guardian-3.3-8b-GGUF,0,443,443,0,443
@@ -95059,6 +95262,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-guardian-3.3-8b-GGUF,3,2452,7475,0,37
 2026-12-10,ibm-granite/granite-guardian-3.3-8b-GGUF,3,2448,7517,0,42
 2026-12-11,ibm-granite/granite-guardian-3.3-8b-GGUF,3,2461,7558,0,41
+2026-12-12,ibm-granite/granite-guardian-3.3-8b-GGUF,3,2403,7625,0,67
 2026-04-14,ibm-granite/granite-guardian-4.0-3b-toxicity-ja,1,4,4,1,4
 2026-04-15,ibm-granite/granite-guardian-4.0-3b-toxicity-ja,1,176,176,0,172
 2026-04-16,ibm-granite/granite-guardian-4.0-3b-toxicity-ja,1,209,209,0,33
@@ -95299,6 +95503,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-guardian-4.0-3b-toxicity-ja,7,414,3210,0,13
 2026-12-10,ibm-granite/granite-guardian-4.0-3b-toxicity-ja,7,409,3218,0,8
 2026-12-11,ibm-granite/granite-guardian-4.0-3b-toxicity-ja,7,407,3228,0,10
+2026-12-12,ibm-granite/granite-guardian-4.0-3b-toxicity-ja,7,410,3239,0,11
 2026-04-30,ibm-granite/granite-guardian-4.1-8b,13,0,0,13,0
 2026-05-01,ibm-granite/granite-guardian-4.1-8b,17,223,223,4,223
 2026-05-02,ibm-granite/granite-guardian-4.1-8b,18,321,321,1,98
@@ -95523,6 +95728,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-guardian-4.1-8b,52,10430,232475,0,246
 2026-12-10,ibm-granite/granite-guardian-4.1-8b,52,10470,232724,0,249
 2026-12-11,ibm-granite/granite-guardian-4.1-8b,52,10362,232934,0,210
+2026-12-12,ibm-granite/granite-guardian-4.1-8b,52,10264,233114,0,180
 2026-05-27,ibm-granite/granite-guardian-4.1-8b-GGUF,0,0,0,0,0
 2026-05-28,ibm-granite/granite-guardian-4.1-8b-GGUF,1,0,0,1,0
 2026-05-29,ibm-granite/granite-guardian-4.1-8b-GGUF,3,481,481,2,481
@@ -95720,6 +95926,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-guardian-4.1-8b-GGUF,5,5267,17978,0,544
 2026-12-10,ibm-granite/granite-guardian-4.1-8b-GGUF,5,5279,18067,0,89
 2026-12-11,ibm-granite/granite-guardian-4.1-8b-GGUF,5,5407,18216,0,149
+2026-12-12,ibm-granite/granite-guardian-4.1-8b-GGUF,5,5379,18323,0,107
 2025-03-03,ibm-granite/granite-guardian-hap-125m,20,305,2001,20,2001
 2025-03-09,ibm-granite/granite-guardian-hap-125m,20,390,2110,0,109
 2025-03-10,ibm-granite/granite-guardian-hap-125m,20,390,2110,0,0
@@ -96356,6 +96563,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-guardian-hap-125m,29,3414,36994,0,60
 2026-12-10,ibm-granite/granite-guardian-hap-125m,29,3377,37027,0,33
 2026-12-11,ibm-granite/granite-guardian-hap-125m,29,3338,37054,0,27
+2026-12-12,ibm-granite/granite-guardian-hap-125m,29,3318,37095,0,41
 2025-03-03,ibm-granite/granite-guardian-hap-38m,32,12280,70129,32,70129
 2025-03-09,ibm-granite/granite-guardian-hap-38m,33,12594,72998,1,2869
 2025-03-10,ibm-granite/granite-guardian-hap-38m,33,12594,72998,0,0
@@ -96992,6 +97200,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-guardian-hap-38m,48,1756,172326,0,75
 2026-12-10,ibm-granite/granite-guardian-hap-38m,48,1787,172415,0,89
 2026-12-11,ibm-granite/granite-guardian-hap-38m,48,1815,172504,0,89
+2026-12-12,ibm-granite/granite-guardian-hap-38m,48,1788,172579,0,75
 2026-02-18,ibm-granite/granite-lib-rag-gpt-oss-r1.0,1,0,0,1,0
 2026-02-19,ibm-granite/granite-lib-rag-gpt-oss-r1.0,1,0,0,0,0
 2026-02-20,ibm-granite/granite-lib-rag-gpt-oss-r1.0,1,0,0,0,0
@@ -97742,6 +97951,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-rag-3.0-8b-lora,9,0,0,0,0
 2026-12-10,ibm-granite/granite-rag-3.0-8b-lora,9,0,0,0,0
 2026-12-11,ibm-granite/granite-rag-3.0-8b-lora,9,0,0,0,0
+2026-12-12,ibm-granite/granite-rag-3.0-8b-lora,9,0,0,0,0
 2025-04-05,ibm-granite/granite-speech-3.2-8b,3,131,131,3,131
 2025-04-06,ibm-granite/granite-speech-3.2-8b,32,150,150,29,19
 2025-04-07,ibm-granite/granite-speech-3.2-8b,38,296,296,6,146
@@ -98354,6 +98564,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-speech-3.2-8b,88,6939,210242,0,236
 2026-12-10,ibm-granite/granite-speech-3.2-8b,89,6910,210436,1,194
 2026-12-11,ibm-granite/granite-speech-3.2-8b,89,6739,210564,0,128
+2026-12-12,ibm-granite/granite-speech-3.2-8b,89,6615,210711,0,147
 2025-05-03,ibm-granite/granite-speech-3.3-2b,3,50,50,3,50
 2025-05-04,ibm-granite/granite-speech-3.3-2b,3,50,50,0,0
 2025-05-05,ibm-granite/granite-speech-3.3-2b,4,56,56,1,6
@@ -98938,6 +99149,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-speech-3.3-2b,57,20746,3211525,0,837
 2026-12-10,ibm-granite/granite-speech-3.3-2b,58,21180,3212505,1,980
 2026-12-11,ibm-granite/granite-speech-3.3-2b,58,21134,3213181,0,676
+2026-12-12,ibm-granite/granite-speech-3.3-2b,58,21268,3213968,0,787
 2025-04-17,ibm-granite/granite-speech-3.3-8b,13,1053,1053,13,1053
 2025-04-18,ibm-granite/granite-speech-3.3-8b,17,1791,1791,4,738
 2025-04-19,ibm-granite/granite-speech-3.3-8b,25,2454,2454,8,663
@@ -99538,6 +99750,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-speech-3.3-8b,172,6308,889240,0,363
 2026-12-10,ibm-granite/granite-speech-3.3-8b,173,6397,889413,1,173
 2026-12-11,ibm-granite/granite-speech-3.3-8b,173,6210,889530,0,117
+2026-12-12,ibm-granite/granite-speech-3.3-8b,173,5967,889645,0,115
 2026-04-30,ibm-granite/granite-speech-4.1-2b,33,110,110,33,110
 2026-05-01,ibm-granite/granite-speech-4.1-2b,49,1070,1070,16,960
 2026-05-02,ibm-granite/granite-speech-4.1-2b,57,6250,6250,8,5180
@@ -99762,6 +99975,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-speech-4.1-2b,169,12660,2200078,0,559
 2026-12-10,ibm-granite/granite-speech-4.1-2b,170,12969,2200850,1,772
 2026-12-11,ibm-granite/granite-speech-4.1-2b,170,12914,2201352,0,502
+2026-12-12,ibm-granite/granite-speech-4.1-2b,170,13198,2202142,0,790
 2026-05-13,ibm-granite/granite-speech-4.1-2b-GGUF,0,0,0,0,0
 2026-05-14,ibm-granite/granite-speech-4.1-2b-GGUF,0,67,67,0,67
 2026-05-15,ibm-granite/granite-speech-4.1-2b-GGUF,0,327,327,0,260
@@ -99973,6 +100187,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-speech-4.1-2b-GGUF,6,1812,10815,0,19
 2026-12-10,ibm-granite/granite-speech-4.1-2b-GGUF,7,1832,10844,1,29
 2026-12-11,ibm-granite/granite-speech-4.1-2b-GGUF,7,1822,10862,0,18
+2026-12-12,ibm-granite/granite-speech-4.1-2b-GGUF,7,1853,10919,0,57
 2026-04-30,ibm-granite/granite-speech-4.1-2b-nar,26,80,234,26,234
 2026-05-01,ibm-granite/granite-speech-4.1-2b-nar,32,174,328,6,94
 2026-05-02,ibm-granite/granite-speech-4.1-2b-nar,33,475,629,1,301
@@ -100197,6 +100412,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-speech-4.1-2b-nar,62,152505,857520,0,3142
 2026-12-10,ibm-granite/granite-speech-4.1-2b-nar,63,151630,861317,1,3797
 2026-12-11,ibm-granite/granite-speech-4.1-2b-nar,63,150395,864291,0,2974
+2026-12-12,ibm-granite/granite-speech-4.1-2b-nar,63,149103,867693,0,3402
 2026-04-30,ibm-granite/granite-speech-4.1-2b-plus,26,58,58,26,58
 2026-05-01,ibm-granite/granite-speech-4.1-2b-plus,37,611,611,11,553
 2026-05-02,ibm-granite/granite-speech-4.1-2b-plus,38,1082,1082,1,471
@@ -100421,6 +100637,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-speech-4.1-2b-plus,104,36073,527223,0,662
 2026-12-10,ibm-granite/granite-speech-4.1-2b-plus,105,36238,527882,1,659
 2026-12-11,ibm-granite/granite-speech-4.1-2b-plus,105,36139,528362,0,480
+2026-12-12,ibm-granite/granite-speech-4.1-2b-plus,105,36006,528833,0,471
 2026-07-01,ibm-granite/granite-speech-4.1-2b-plus-GGUF,0,0,0,0,0
 2026-07-02,ibm-granite/granite-speech-4.1-2b-plus-GGUF,0,0,0,0,0
 2026-07-03,ibm-granite/granite-speech-4.1-2b-plus-GGUF,0,64,64,0,64
@@ -100584,6 +100801,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-speech-4.1-2b-plus-GGUF,7,2970,6725,0,83
 2026-12-10,ibm-granite/granite-speech-4.1-2b-plus-GGUF,8,2986,6763,1,38
 2026-12-11,ibm-granite/granite-speech-4.1-2b-plus-GGUF,8,2984,6776,0,13
+2026-12-12,ibm-granite/granite-speech-4.1-2b-plus-GGUF,8,3020,6827,0,51
 2026-10-22,ibm-granite/granite-speech-5.0-2b,31,105,105,31,105
 2026-10-23,ibm-granite/granite-speech-5.0-2b,42,212,212,11,107
 2026-10-24,ibm-granite/granite-speech-5.0-2b,48,1125,1125,6,913
@@ -100634,6 +100852,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-speech-5.0-2b,90,20787,30387,1,2181
 2026-12-10,ibm-granite/granite-speech-5.0-2b,91,21879,31698,1,1311
 2026-12-11,ibm-granite/granite-speech-5.0-2b,91,22697,32760,0,1062
+2026-12-12,ibm-granite/granite-speech-5.0-2b,91,23664,34019,0,1259
 2026-10-22,ibm-granite/granite-speech-5.0-2b-GGUF,0,177,177,0,177
 2026-10-23,ibm-granite/granite-speech-5.0-2b-GGUF,2,459,459,2,282
 2026-10-24,ibm-granite/granite-speech-5.0-2b-GGUF,2,763,763,0,304
@@ -100684,6 +100903,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-speech-5.0-2b-GGUF,5,7999,13587,0,259
 2026-12-10,ibm-granite/granite-speech-5.0-2b-GGUF,6,8058,13731,1,144
 2026-12-11,ibm-granite/granite-speech-5.0-2b-GGUF,6,7980,13852,0,121
+2026-12-12,ibm-granite/granite-speech-5.0-2b-GGUF,6,8115,14080,0,228
 2026-10-29,ibm-granite/granite-speech-5.0-2b-ONNX,0,0,0,0,0
 2026-10-30,ibm-granite/granite-speech-5.0-2b-ONNX,0,21,21,0,21
 2026-10-31,ibm-granite/granite-speech-5.0-2b-ONNX,0,139,139,0,118
@@ -100727,6 +100947,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-speech-5.0-2b-ONNX,0,2537,4268,0,132
 2026-12-10,ibm-granite/granite-speech-5.0-2b-ONNX,0,2502,4323,0,55
 2026-12-11,ibm-granite/granite-speech-5.0-2b-ONNX,0,2470,4391,0,68
+2026-12-12,ibm-granite/granite-speech-5.0-2b-ONNX,0,2433,4450,0,59
 2026-08-26,ibm-granite/granite-speech-5.0-470m-turboctc,12,260,260,12,260
 2026-08-27,ibm-granite/granite-speech-5.0-470m-turboctc,25,1209,1209,13,949
 2026-08-28,ibm-granite/granite-speech-5.0-470m-turboctc,36,1209,1209,11,0
@@ -100834,6 +101055,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-speech-5.0-470m-turboctc,129,40458,183503,0,2751
 2026-12-10,ibm-granite/granite-speech-5.0-470m-turboctc,130,40666,185109,1,1606
 2026-12-11,ibm-granite/granite-speech-5.0-470m-turboctc,130,40836,186491,0,1382
+2026-12-12,ibm-granite/granite-speech-5.0-470m-turboctc,130,40985,188084,0,1593
 2026-08-26,ibm-granite/granite-speech-5.0-470m-turboctc-nc,8,55,55,8,55
 2026-08-27,ibm-granite/granite-speech-5.0-470m-turboctc-nc,17,228,228,9,173
 2026-08-28,ibm-granite/granite-speech-5.0-470m-turboctc-nc,28,228,228,11,0
@@ -100941,6 +101163,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-speech-5.0-470m-turboctc-nc,47,104415,146456,0,131
 2026-12-10,ibm-granite/granite-speech-5.0-470m-turboctc-nc,48,2426,146551,1,95
 2026-12-11,ibm-granite/granite-speech-5.0-470m-turboctc-nc,48,2426,146588,0,37
+2026-12-12,ibm-granite/granite-speech-5.0-470m-turboctc-nc,48,2396,146615,0,27
 2026-07-08,ibm-granite/granite-swash-2b,0,0,0,0,0
 2026-07-09,ibm-granite/granite-swash-2b,3,0,0,3,0
 2026-07-10,ibm-granite/granite-swash-2b,4,24,24,1,24
@@ -101097,6 +101320,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-swash-2b,6,2310,41448,0,157
 2026-12-10,ibm-granite/granite-swash-2b,6,2334,41549,0,101
 2026-12-11,ibm-granite/granite-swash-2b,6,2362,41642,0,93
+2026-12-12,ibm-granite/granite-swash-2b,6,2378,41733,0,91
 2026-07-08,ibm-granite/granite-swash-3b-a600m,1,13,13,1,13
 2026-07-09,ibm-granite/granite-swash-3b-a600m,5,13,13,4,0
 2026-07-10,ibm-granite/granite-swash-3b-a600m,6,94,94,1,81
@@ -101253,6 +101477,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-swash-3b-a600m,16,2552,39822,0,184
 2026-12-10,ibm-granite/granite-swash-3b-a600m,16,2556,39903,0,81
 2026-12-11,ibm-granite/granite-swash-3b-a600m,16,2579,39996,0,93
+2026-12-12,ibm-granite/granite-swash-3b-a600m,16,2619,40102,0,106
 2026-10-16,ibm-granite/granite-switch-4.1-30b,8,0,0,8,0
 2026-10-17,ibm-granite/granite-switch-4.1-30b,18,178,178,10,178
 2026-10-18,ibm-granite/granite-switch-4.1-30b,21,382,382,3,204
@@ -101309,6 +101534,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-switch-4.1-30b,47,3067,7766,0,143
 2026-12-10,ibm-granite/granite-switch-4.1-30b,48,3036,7845,1,79
 2026-12-11,ibm-granite/granite-switch-4.1-30b,48,2992,7926,0,81
+2026-12-12,ibm-granite/granite-switch-4.1-30b,48,2986,8048,0,122
 2026-10-24,ibm-granite/granite-switch-4.1-30b-GGUF,0,46,46,0,46
 2026-10-25,ibm-granite/granite-switch-4.1-30b-GGUF,0,556,556,0,510
 2026-10-26,ibm-granite/granite-switch-4.1-30b-GGUF,0,597,597,0,41
@@ -101357,6 +101583,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-switch-4.1-30b-GGUF,0,6446,9231,0,180
 2026-12-10,ibm-granite/granite-switch-4.1-30b-GGUF,0,6483,9328,0,97
 2026-12-11,ibm-granite/granite-switch-4.1-30b-GGUF,0,6514,9474,0,146
+2026-12-12,ibm-granite/granite-switch-4.1-30b-GGUF,0,6527,9656,0,182
 2026-05-07,ibm-granite/granite-switch-4.1-30b-preview,0,35,35,0,35
 2026-05-08,ibm-granite/granite-switch-4.1-30b-preview,0,51,51,0,16
 2026-05-09,ibm-granite/granite-switch-4.1-30b-preview,0,68,68,0,17
@@ -101574,6 +101801,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-switch-4.1-30b-preview,29,640,4475,0,19
 2026-12-10,ibm-granite/granite-switch-4.1-30b-preview,29,644,4493,0,18
 2026-12-11,ibm-granite/granite-switch-4.1-30b-preview,29,637,4514,0,21
+2026-12-12,ibm-granite/granite-switch-4.1-30b-preview,29,635,4532,0,18
 2026-05-07,ibm-granite/granite-switch-4.1-3b-preview,2,276,276,2,276
 2026-05-08,ibm-granite/granite-switch-4.1-3b-preview,2,304,304,0,28
 2026-05-09,ibm-granite/granite-switch-4.1-3b-preview,3,338,338,1,34
@@ -101791,6 +102019,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-switch-4.1-3b-preview,37,1075,23321,0,38
 2026-12-10,ibm-granite/granite-switch-4.1-3b-preview,37,1007,23354,0,33
 2026-12-11,ibm-granite/granite-switch-4.1-3b-preview,38,1013,23392,1,38
+2026-12-12,ibm-granite/granite-switch-4.1-3b-preview,38,1024,23467,0,75
 2026-10-16,ibm-granite/granite-switch-4.1-8b,5,28,28,5,28
 2026-10-17,ibm-granite/granite-switch-4.1-8b,20,278,278,15,250
 2026-10-18,ibm-granite/granite-switch-4.1-8b,24,567,567,4,289
@@ -101847,6 +102076,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-switch-4.1-8b,60,4887,10746,0,351
 2026-12-10,ibm-granite/granite-switch-4.1-8b,60,4873,10886,0,140
 2026-12-11,ibm-granite/granite-switch-4.1-8b,60,4847,11001,0,115
+2026-12-12,ibm-granite/granite-switch-4.1-8b,60,4803,11139,0,138
 2026-10-24,ibm-granite/granite-switch-4.1-8b-GGUF,0,86,86,0,86
 2026-10-25,ibm-granite/granite-switch-4.1-8b-GGUF,0,569,569,0,483
 2026-10-26,ibm-granite/granite-switch-4.1-8b-GGUF,1,788,788,1,219
@@ -101895,6 +102125,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-switch-4.1-8b-GGUF,3,11367,15036,0,552
 2026-12-10,ibm-granite/granite-switch-4.1-8b-GGUF,3,11524,15241,0,205
 2026-12-11,ibm-granite/granite-switch-4.1-8b-GGUF,3,11580,15419,0,178
+2026-12-12,ibm-granite/granite-switch-4.1-8b-GGUF,3,11508,15602,0,183
 2026-05-07,ibm-granite/granite-switch-4.1-8b-preview,3,37,37,3,37
 2026-05-08,ibm-granite/granite-switch-4.1-8b-preview,3,51,51,0,14
 2026-05-09,ibm-granite/granite-switch-4.1-8b-preview,3,83,83,0,32
@@ -102112,6 +102343,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-switch-4.1-8b-preview,32,584,5833,0,14
 2026-12-10,ibm-granite/granite-switch-4.1-8b-preview,32,581,5846,0,13
 2026-12-11,ibm-granite/granite-switch-4.1-8b-preview,32,579,5868,0,22
+2026-12-12,ibm-granite/granite-switch-4.1-8b-preview,32,585,5886,0,18
 2026-10-06,ibm-granite/granite-timeseries-ensemble-r1,0,25,25,0,25
 2026-10-07,ibm-granite/granite-timeseries-ensemble-r1,1,36,36,1,11
 2026-10-08,ibm-granite/granite-timeseries-ensemble-r1,2,44,44,1,8
@@ -102178,6 +102410,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-timeseries-ensemble-r1,9,303,756,0,28
 2026-12-10,ibm-granite/granite-timeseries-ensemble-r1,9,304,772,0,16
 2026-12-11,ibm-granite/granite-timeseries-ensemble-r1,9,299,776,0,4
+2026-12-12,ibm-granite/granite-timeseries-ensemble-r1,9,300,782,0,6
 2025-09-13,ibm-granite/granite-timeseries-flowstate-r1,1,0,0,1,0
 2025-09-14,ibm-granite/granite-timeseries-flowstate-r1,4,10,10,3,10
 2025-09-15,ibm-granite/granite-timeseries-flowstate-r1,4,16,16,0,6
@@ -102629,6 +102862,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-timeseries-flowstate-r1,29,22716,813675,0,214
 2026-12-10,ibm-granite/granite-timeseries-flowstate-r1,29,21884,814543,0,868
 2026-12-11,ibm-granite/granite-timeseries-flowstate-r1,29,24846,818218,0,3675
+2026-12-12,ibm-granite/granite-timeseries-flowstate-r1,29,25375,818874,0,656
 2025-03-03,ibm-granite/granite-timeseries-patchtsmixer,15,6925,16562,15,16562
 2025-03-09,ibm-granite/granite-timeseries-patchtsmixer,16,6948,16744,1,182
 2025-03-10,ibm-granite/granite-timeseries-patchtsmixer,16,6948,16744,0,0
@@ -103265,6 +103499,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-timeseries-patchtsmixer,23,10251,97058,0,11
 2026-12-10,ibm-granite/granite-timeseries-patchtsmixer,23,10214,97075,0,17
 2026-12-11,ibm-granite/granite-timeseries-patchtsmixer,23,10211,97101,0,26
+2026-12-12,ibm-granite/granite-timeseries-patchtsmixer,23,10221,97119,0,18
 2025-03-03,ibm-granite/granite-timeseries-patchtst,9,5850,14970,9,14970
 2025-03-09,ibm-granite/granite-timeseries-patchtst,9,6951,16179,0,1209
 2025-03-10,ibm-granite/granite-timeseries-patchtst,9,6951,16179,0,0
@@ -103901,6 +104136,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-timeseries-patchtst,20,3362,273520,0,149
 2026-12-10,ibm-granite/granite-timeseries-patchtst,20,3271,273631,0,111
 2026-12-11,ibm-granite/granite-timeseries-patchtst,20,3252,273715,0,84
+2026-12-12,ibm-granite/granite-timeseries-patchtst,20,3252,273799,0,84
 2026-03-26,ibm-granite/granite-timeseries-patchtst-fm-r1,0,20,20,0,20
 2026-03-27,ibm-granite/granite-timeseries-patchtst-fm-r1,0,30,30,0,10
 2026-03-28,ibm-granite/granite-timeseries-patchtst-fm-r1,0,30,30,0,0
@@ -104160,6 +104396,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-timeseries-patchtst-fm-r1,7,9319,171892,0,71
 2026-12-10,ibm-granite/granite-timeseries-patchtst-fm-r1,7,13689,177647,0,5755
 2026-12-11,ibm-granite/granite-timeseries-patchtst-fm-r1,7,22420,186443,0,8796
+2026-12-12,ibm-granite/granite-timeseries-patchtst-fm-r1,7,28939,193146,0,6703
 2026-08-29,ibm-granite/granite-timeseries-patchtst-fm-r2,1,0,0,1,0
 2026-08-30,ibm-granite/granite-timeseries-patchtst-fm-r2,3,0,0,2,0
 2026-08-31,ibm-granite/granite-timeseries-patchtst-fm-r2,3,25,25,0,25
@@ -104264,6 +104501,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-timeseries-patchtst-fm-r2,18,1960897,2408284,0,275
 2026-12-10,ibm-granite/granite-timeseries-patchtst-fm-r2,18,1959637,2409020,0,736
 2026-12-11,ibm-granite/granite-timeseries-patchtst-fm-r2,19,1960563,2412574,1,3554
+2026-12-12,ibm-granite/granite-timeseries-patchtst-fm-r2,19,1960643,2413094,0,520
 2025-06-14,ibm-granite/granite-timeseries-tspulse-r1,2,1,1,2,1
 2025-06-15,ibm-granite/granite-timeseries-tspulse-r1,3,77,77,1,76
 2025-06-16,ibm-granite/granite-timeseries-tspulse-r1,3,85,85,0,8
@@ -104806,6 +105044,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-timeseries-tspulse-r1,39,92145,4410359,0,1387
 2026-12-10,ibm-granite/granite-timeseries-tspulse-r1,39,91152,4410741,0,382
 2026-12-11,ibm-granite/granite-timeseries-tspulse-r1,39,91816,4412178,0,1437
+2026-12-12,ibm-granite/granite-timeseries-tspulse-r1,39,92773,4414037,0,1859
 2025-03-03,ibm-granite/granite-timeseries-ttm-r1,267,2354110,7778974,267,7778974
 2025-03-09,ibm-granite/granite-timeseries-ttm-r1,267,3085169,8795357,0,1016383
 2025-03-10,ibm-granite/granite-timeseries-ttm-r1,267,3085169,8795357,0,0
@@ -105442,6 +105681,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-timeseries-ttm-r1,332,14473,27556047,0,319
 2026-12-10,ibm-granite/granite-timeseries-ttm-r1,332,14206,27556318,0,271
 2026-12-11,ibm-granite/granite-timeseries-ttm-r1,332,13922,27556570,0,252
+2026-12-12,ibm-granite/granite-timeseries-ttm-r1,332,13681,27556912,0,342
 2025-03-03,ibm-granite/granite-timeseries-ttm-r2,61,1036301,1512456,61,1512456
 2025-03-09,ibm-granite/granite-timeseries-ttm-r2,70,1042816,1567871,9,55415
 2025-03-10,ibm-granite/granite-timeseries-ttm-r2,70,1042816,1567871,0,0
@@ -106078,6 +106318,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-timeseries-ttm-r2,169,94468,12655260,0,3006
 2026-12-10,ibm-granite/granite-timeseries-ttm-r2,170,95420,12658412,1,3152
 2026-12-11,ibm-granite/granite-timeseries-ttm-r2,170,96505,12661556,0,3144
+2026-12-12,ibm-granite/granite-timeseries-ttm-r2,170,93376,12664142,0,2586
 2026-07-09,ibm-granite/granite-timeseries-ttm-r3,3,2861,2861,3,2861
 2026-07-10,ibm-granite/granite-timeseries-ttm-r3,4,2882,2882,1,21
 2026-07-11,ibm-granite/granite-timeseries-ttm-r3,4,2934,2934,0,52
@@ -106233,6 +106474,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-timeseries-ttm-r3,21,13714,2391220,0,182
 2026-12-10,ibm-granite/granite-timeseries-ttm-r3,21,16178,2393994,0,2774
 2026-12-11,ibm-granite/granite-timeseries-ttm-r3,22,1125801,3503965,1,1109971
+2026-12-12,ibm-granite/granite-timeseries-ttm-r3,23,1182398,3560856,1,56891
 2025-03-03,ibm-granite/granite-uncertainty-3.0-8b-lora,3,0,0,3,0
 2025-03-09,ibm-granite/granite-uncertainty-3.0-8b-lora,3,0,0,0,0
 2025-03-10,ibm-granite/granite-uncertainty-3.0-8b-lora,3,0,0,0,0
@@ -106869,6 +107111,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-uncertainty-3.0-8b-lora,5,0,0,0,0
 2026-12-10,ibm-granite/granite-uncertainty-3.0-8b-lora,5,0,0,0,0
 2026-12-11,ibm-granite/granite-uncertainty-3.0-8b-lora,5,0,0,0,0
+2026-12-12,ibm-granite/granite-uncertainty-3.0-8b-lora,5,0,0,0,0
 2025-04-02,ibm-granite/granite-uncertainty-3.2-8b-lora,1,0,0,1,0
 2025-04-03,ibm-granite/granite-uncertainty-3.2-8b-lora,2,0,0,1,0
 2025-04-04,ibm-granite/granite-uncertainty-3.2-8b-lora,2,0,0,0,0
@@ -107515,6 +107758,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-vision-3.1-2b-preview,115,2876,62621,0,132
 2026-12-10,ibm-granite/granite-vision-3.1-2b-preview,115,2926,62725,0,104
 2026-12-11,ibm-granite/granite-vision-3.1-2b-preview,115,2862,62803,0,78
+2026-12-12,ibm-granite/granite-vision-3.1-2b-preview,115,2816,62863,0,60
 2025-03-03,ibm-granite/granite-vision-3.2-2b,30,2004,2004,30,2004
 2025-03-09,ibm-granite/granite-vision-3.2-2b,48,6275,6275,18,4271
 2025-03-10,ibm-granite/granite-vision-3.2-2b,48,6275,6275,0,0
@@ -108151,6 +108395,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-vision-3.2-2b,126,4416,160806,0,121
 2026-12-10,ibm-granite/granite-vision-3.2-2b,126,4521,160976,0,170
 2026-12-11,ibm-granite/granite-vision-3.2-2b,126,4553,161169,0,193
+2026-12-12,ibm-granite/granite-vision-3.2-2b,126,4559,161289,0,120
 2025-06-12,ibm-granite/granite-vision-3.3-2b,1,0,0,1,0
 2025-06-13,ibm-granite/granite-vision-3.3-2b,2,64,64,1,64
 2025-06-14,ibm-granite/granite-vision-3.3-2b,3,155,155,1,91
@@ -108695,6 +108940,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-vision-3.3-2b,88,33504,2023444,0,670
 2026-12-10,ibm-granite/granite-vision-3.3-2b,89,31614,2024130,1,686
 2026-12-11,ibm-granite/granite-vision-3.3-2b,89,29470,2024626,0,496
+2026-12-12,ibm-granite/granite-vision-3.3-2b,89,27462,2025295,0,669
 2025-08-13,ibm-granite/granite-vision-3.3-2b-GGUF,0,0,0,0,0
 2025-08-14,ibm-granite/granite-vision-3.3-2b-GGUF,0,0,0,0,0
 2025-08-15,ibm-granite/granite-vision-3.3-2b-GGUF,0,343,343,0,343
@@ -109177,6 +109423,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-vision-3.3-2b-GGUF,16,2626,21916,0,23
 2026-12-10,ibm-granite/granite-vision-3.3-2b-GGUF,16,2631,21966,0,50
 2026-12-11,ibm-granite/granite-vision-3.3-2b-GGUF,16,2652,21996,0,30
+2026-12-12,ibm-granite/granite-vision-3.3-2b-GGUF,16,2697,22061,0,65
 2026-02-03,ibm-granite/granite-vision-3.3-2b-chart2csv-preview,0,1,1,0,1
 2026-02-04,ibm-granite/granite-vision-3.3-2b-chart2csv-preview,2,3,3,2,2
 2026-02-05,ibm-granite/granite-vision-3.3-2b-chart2csv-preview,7,51,51,5,48
@@ -109487,6 +109734,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-vision-3.3-2b-chart2csv-preview,17,3218,20503,0,125
 2026-12-10,ibm-granite/granite-vision-3.3-2b-chart2csv-preview,17,3257,20620,0,117
 2026-12-11,ibm-granite/granite-vision-3.3-2b-chart2csv-preview,17,3175,20686,0,66
+2026-12-12,ibm-granite/granite-vision-3.3-2b-chart2csv-preview,17,3126,20762,0,76
 2026-03-14,ibm-granite/granite-vision-3.3-2b-chart2csv-preview-GGUF,1,0,0,1,0
 2026-03-15,ibm-granite/granite-vision-3.3-2b-chart2csv-preview-GGUF,1,114,114,0,114
 2026-03-16,ibm-granite/granite-vision-3.3-2b-chart2csv-preview-GGUF,1,143,143,0,29
@@ -109758,6 +110006,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-vision-3.3-2b-chart2csv-preview-GGUF,2,856,2203,0,112
 2026-12-10,ibm-granite/granite-vision-3.3-2b-chart2csv-preview-GGUF,2,864,2215,0,12
 2026-12-11,ibm-granite/granite-vision-3.3-2b-chart2csv-preview-GGUF,2,871,2223,0,8
+2026-12-12,ibm-granite/granite-vision-3.3-2b-chart2csv-preview-GGUF,2,758,2260,0,37
 2025-06-13,ibm-granite/granite-vision-3.3-2b-embedding,4,205,205,4,205
 2025-06-14,ibm-granite/granite-vision-3.3-2b-embedding,5,215,215,1,10
 2025-06-15,ibm-granite/granite-vision-3.3-2b-embedding,5,215,215,0,0
@@ -110301,6 +110550,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-vision-3.3-2b-embedding,29,561,17850,0,24
 2026-12-10,ibm-granite/granite-vision-3.3-2b-embedding,30,547,17872,1,22
 2026-12-11,ibm-granite/granite-vision-3.3-2b-embedding,30,572,17929,0,57
+2026-12-12,ibm-granite/granite-vision-3.3-2b-embedding,30,578,17964,0,35
 2026-04-30,ibm-granite/granite-vision-4.1-4b,22,3406,3406,22,3406
 2026-05-01,ibm-granite/granite-vision-4.1-4b,38,3902,3902,16,496
 2026-05-02,ibm-granite/granite-vision-4.1-4b,40,5165,5165,2,1263
@@ -110525,6 +110775,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-vision-4.1-4b,117,33333,1024105,0,631
 2026-12-10,ibm-granite/granite-vision-4.1-4b,117,32115,1024704,0,599
 2026-12-11,ibm-granite/granite-vision-4.1-4b,117,30932,1025324,0,620
+2026-12-12,ibm-granite/granite-vision-4.1-4b,117,30305,1026243,0,919
 2026-06-25,ibm-granite/granite-vision-4.1-4b-GGUF,0,17,17,0,17
 2026-06-26,ibm-granite/granite-vision-4.1-4b-GGUF,2,29,29,2,12
 2026-06-27,ibm-granite/granite-vision-4.1-4b-GGUF,2,292,292,0,263
@@ -110694,6 +110945,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-vision-4.1-4b-GGUF,10,9347,26131,0,85
 2026-12-10,ibm-granite/granite-vision-4.1-4b-GGUF,10,9298,26197,0,66
 2026-12-11,ibm-granite/granite-vision-4.1-4b-GGUF,9,9303,26261,-1,64
+2026-12-12,ibm-granite/granite-vision-4.1-4b-GGUF,9,9128,26368,0,107
 2026-12-01,ibm-granite/granite-vision-5.0-4b,31,245,247,31,247
 2026-12-02,ibm-granite/granite-vision-5.0-4b,46,608,610,15,363
 2026-12-04,ibm-granite/granite-vision-5.0-4b,86,994,996,40,386
@@ -110704,6 +110956,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-vision-5.0-4b,89,2778,2780,1,432
 2026-12-10,ibm-granite/granite-vision-5.0-4b,89,2988,2997,0,217
 2026-12-11,ibm-granite/granite-vision-5.0-4b,90,3170,3181,1,184
+2026-12-12,ibm-granite/granite-vision-5.0-4b,90,3296,3315,0,134
 2026-12-02,ibm-granite/granite-vision-5.0-4b-GGUF,6,321,321,6,321
 2026-12-04,ibm-granite/granite-vision-5.0-4b-GGUF,15,2286,2286,9,1965
 2026-12-05,ibm-granite/granite-vision-5.0-4b-GGUF,18,4660,4660,3,2374
@@ -110713,6 +110966,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granite-vision-5.0-4b-GGUF,19,9394,9394,0,1471
 2026-12-10,ibm-granite/granite-vision-5.0-4b-GGUF,19,9996,9996,0,602
 2026-12-11,ibm-granite/granite-vision-5.0-4b-GGUF,21,10560,10560,2,564
+2026-12-12,ibm-granite/granite-vision-5.0-4b-GGUF,21,10948,10948,0,388
 2026-03-18,ibm-granite/granitelib-core-r1.0,8,0,0,8,0
 2026-03-19,ibm-granite/granitelib-core-r1.0,8,0,0,0,0
 2026-03-20,ibm-granite/granitelib-core-r1.0,8,0,0,0,0
@@ -110980,6 +111234,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granitelib-core-r1.0,45,7268,52620,0,203
 2026-12-10,ibm-granite/granitelib-core-r1.0,45,7294,53006,0,386
 2026-12-11,ibm-granite/granitelib-core-r1.0,45,7440,53294,0,288
+2026-12-12,ibm-granite/granitelib-core-r1.0,45,7863,54192,0,898
 2026-03-18,ibm-granite/granitelib-guardian-r1.0,7,0,0,7,0
 2026-03-19,ibm-granite/granitelib-guardian-r1.0,7,0,0,0,0
 2026-03-20,ibm-granite/granitelib-guardian-r1.0,9,0,0,2,0
@@ -111247,6 +111502,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granitelib-guardian-r1.0,48,2250,24103,0,129
 2026-12-10,ibm-granite/granitelib-guardian-r1.0,48,2274,24224,0,121
 2026-12-11,ibm-granite/granitelib-guardian-r1.0,48,2319,24307,0,83
+2026-12-12,ibm-granite/granitelib-guardian-r1.0,48,2491,24544,0,237
 2026-03-14,ibm-granite/granitelib-rag-gpt-oss-r1.0,2,4,4,2,4
 2026-03-15,ibm-granite/granitelib-rag-gpt-oss-r1.0,2,4,4,0,0
 2026-03-16,ibm-granite/granitelib-rag-gpt-oss-r1.0,2,4,4,0,0
@@ -111518,6 +111774,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granitelib-rag-gpt-oss-r1.0,11,584,1247,0,10
 2026-12-10,ibm-granite/granitelib-rag-gpt-oss-r1.0,11,590,1258,0,11
 2026-12-11,ibm-granite/granitelib-rag-gpt-oss-r1.0,11,590,1258,0,0
+2026-12-12,ibm-granite/granitelib-rag-gpt-oss-r1.0,11,607,1278,0,20
 2026-03-13,ibm-granite/granitelib-rag-r1.0,2,762,1319,2,1319
 2026-03-14,ibm-granite/granitelib-rag-r1.0,2,943,1503,0,184
 2026-03-15,ibm-granite/granitelib-rag-r1.0,2,1719,2291,0,788
@@ -111790,6 +112047,7 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/granitelib-rag-r1.0,64,14769,142664,0,261
 2026-12-10,ibm-granite/granitelib-rag-r1.0,64,14792,143204,0,540
 2026-12-11,ibm-granite/granitelib-rag-r1.0,64,15062,143677,0,473
+2026-12-12,ibm-granite/granitelib-rag-r1.0,64,15798,144972,0,1295
 2025-09-28,ibm-granite/rag-intrinsics-lib,0,0,0,0,0
 2025-09-29,ibm-granite/rag-intrinsics-lib,0,0,0,0,0
 2025-09-30,ibm-granite/rag-intrinsics-lib,1,0,0,1,0
@@ -112225,3 +112483,4 @@ date,model_id,likes,downloads,downloads_all_time,likes_delta,downloads_delta
 2026-12-09,ibm-granite/rag-intrinsics-lib,12,0,0,0,0
 2026-12-10,ibm-granite/rag-intrinsics-lib,12,0,0,0,0
 2026-12-11,ibm-granite/rag-intrinsics-lib,12,0,0,0,0
+2026-12-12,ibm-granite/rag-intrinsics-lib,12,0,0,0,0
